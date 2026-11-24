@@ -1757,20 +1757,285 @@ Lacznie XP: 3490 + 180 = 3670
 
 ---
 
-Gudo (falszywe: Szafran) - Ja
-Joseph (falszywe: Madred) - Krysu
-Thet'An'Naen (falszywe: Loren) - Janek
-Istern'Riorn (Istern lub Riorn) (falszywe: Tor'Ri'Eot (Torri)) - Maciek
-Mor'Or'Lin (Morlin) (falszywe: Mil'Wil'Naer (Willy)) - Kuba
+GM - moris1928
+
+Gudo (falszywe: Szafran) - Ja - molybdenum2742
+Joseph (falszywe: Madred) - Krysu - belnail
+Thet'An'Naen (falszywe: Loren) - Janek - j.mysliwy_42469
+Istern'Riorn (Istern lub Riorn) (falszywe: Tor'Ri'Eot (Torri)) - Maciek - _vyvr
+Mor'Or'Lin (Morlin) (falszywe: Mil'Wil'Naer (Willy)) - Kuba - legion7548
 
 ---
 
-PUNKTY REKAWICY: 39
+PUNKTY REKAWICY: 25
 STAN AMUNICJI: 18/18
 
 ---
 
+Przed sesja ustalamy jak dziala rekawica: przez rok nie bylo okazji z niej strzelac, wiec jest pelna - 18/18. Ladowanie kosztuje 1 Rane za kazdy pelny rzad (po naboju na kazda lufe), wiec przeladowywanie jak jestem poharatany to slaby pomysl. Joseph przypomina ze niziolki w tej edycji nie moga mutowac - to chociaz jakis plus.
+
+Stoimy pod drzwiami Berenice w domu matek (wejscie od strony galerii). Jest 14:00. Na oczyszczenie Naena mamy czas do jutrzejszego trzeciego dzwonu - jak sie nie uda, Gauntier odda go strazy ksiazecej. Od teraz czas w grze leci rownolegle z prawdziwym (co pol godziny cos sie dzieje), wiec kazda minuta sie liczy.
+
+Zza drzwi slychac przesuwane naczynia, przyspieszony oddech i szelest plotna - jak podchodzimy, robi sie cisza. Ustalamy ze gadac bedzie Morlin, bo przez rok pracy w swiatyni zna ja najlepiej. Naen sie nie wychyla - jest glownym podejrzanym i nie chce robic paniki.
+
+Wchodzimy. Berenice zaskoczona - mowi ze nie wolno nam tu wchodzic, bo Gauntier zabronil nam wstepu do domu matek. No trudno. Morlin prosi zebysmy wyszli i zamkneli drzwi - stoimy pod drzwiami i slyszymy cala rozmowe. Morlin: "Wybacz mi, siostro, i moim towarzyszom, ale sprawa jest nadzwyczajna."
+
+Morlin wskazuje na rozdarty rekaw - Berenice dalej swoje: zahaczyla o gwozdz w magazynie z plotnami, bo przekladala tam materialy. Morlin podchodzi ja sprytnie - pyta czy do prania nie uzywaja jakiegos konkretnego mydla i opisuje jej zapach ze strzepu materialu. Widac ze reaguje, ale mowi "Nie wiem, o czym mowisz." Morlin na to ze dalby sobie reke uciac, ze czul ten zapach miedzy czystymi plotnami - moze ktoras kaplanka ma takie perfumy? "Zadna kaplanka takich perfum nie uzywa. My nie mozemy uzywac perfum." Morlin: "Nie wiem skad ten zapach, ale byl bardzo przyjemny, nadawalby sie do prania."
+
+Morlin spokojnie i lagodnie pyta czy nie widziala kogos kto zachowywal sie dziwnie - udany test Przekonywania. Berenice oddycha coraz szybciej, pociera rece, nagle przestaje i patrzy na nie jakby widziala je pierwszy raz:
+
+"Szarpnelam i zerwalam rekaw. Chcialam puscic. Ale ta wysoka siostra powiedziala, zebym wytrzymala jeszcze jeden oddech. Potem drugi. Potem trzeci."
+
+Opowiada ze Jehanna lapala powietrze, jakby nie mogla go wypuscic. Morlin bierze jej dlonie w swoje - "Spokojnie, siostro." Berenice ze lzami w oczach: "To ja trzymalam ten material... kiedy go odjelam, Jehanna juz nie patrzyla. Byla martwa." Zaczyna ryczec.
+
+Podchodzi do stolu i pokazuje Morlinowi srebrna nakretke od fiolki - ptak, a pod nim fale. Fiolke dostala zeby "uspokoic siostre" na wypadek gdyby Jehanna nie chciala dopuscic do obrzadu. Chciala tylko, zeby nowa tkanina zostala uzyta, mimo ze stara zostala usunieta. "Nie wiem, czemu to zrobilam. Jakby cos mi kazalo to zrobic." Nie chciala jej zabic - to przez "te kobiete". (Nakretki na razie nie zabieramy.)
+
+Berenice obwinia tez Roseline de Vaux - to od niej dostala fiolke, ale to przeciez nie mialo Jehanny zabic. Istern od razu podejrzewa ze Agata podszywa sie pod Roseline - ale nie, Berenice mowi o dwoch roznych osobach. (My i tak dalej podejrzewamy ze Roseline - stara bogata arystokratka od imprezek - to wampirzyca.)
+
+Na koniec Berenice opisuje te kobiete: wysoka siostra w szatach kaplanskich, z dziwnymi kruczoczarnymi "wlosami", ktorych nie mogla dobrze zobaczyc. To kurwa Agata! Przebrana za kaplanke lazi sobie po swiatyni.
+
+I dokladnie w tym momencie, kiedy mowi o Agacie, pod skora jej lewej reki zaczyna sie ruszac wybrzuszona czarna nic. Berenice urywa w pol slowa, zrenice jej sie rozszerzaja i mowi glosem Agaty: "Pionki nie zeznaja." Rzuca sie do blatu. Morlin probuje ja zlapac - pudlo, przerzut, znowu pudlo. Berenice sie wyslizguje, chwyta nozyce i przyklada je sobie do szyi. Slyszymy harmider i wpadamy wszyscy do srodka. Inicjatywa!
+
+- Istern niepostrzezenie przemyka za Berenice i chce ja chwycic za rece z nozycami, ale ona sie szarpie, a on boi sie ze przez niego wbije je sobie w szyje - odpuszcza. Chetnie by ja ogluszyl, ale nie ma juz akcji.
+- Naen wskakuje na stol i probuje odciagnac nozyce od jej szyi - nie potrafi jej zlapac w kontrolowany sposob, boi sie ze sie szarpnie i nozyce wejda.
+- Joseph tez sie dolacza do szarpaniny, ale przy Berenice jest juz za duzo ludzi i nie siega. "Kurwa mac, jaka silna baba!"
+- Ja probuje ja przegadac - ze to najgorsza decyzja jaka moze podjac, ze cokolwiek sie stalo jej zycie nie jest tego warte i zeby odlozyla nozyce. Widze ze placze, ale to nie ona kieruje swoim cialem - cialo robi swoje.
+- Mija pierwsze pol godziny - jest 14:30.
+- Morlin podchodzi do niej i przyklada jej do glowy dlonie ze znakami Szaliji - "Jestes w swietym miejscu, demonie! Odejdz stad, nie masz tu wladzy!". Rzut na rozproszenie magii wychodzi idealnie. Czarna nic rozpuszcza sie w jej skorze, wychodzi z reki i zamienia sie w czarne pioro. Pioro ustawia sie w strone drugich drzwi i wylatuje pod nimi.
+
+"Lapcie pioro!" - Istern i Naen leca za nim. Pioro przelatuje miedzy kruzgankami korytarza gospodarczego i wylatuje za mury swiatyni. Istern dobiega do okna - "Cholera!". Uciekl skurwiel.
+
+Berenice traci przytomnosc, Morlin ja podtrzymuje. Wpada Mirella - "Co sie tutaj dzieje? Co jest z Berenice?". Morlin: "Siostra Berenice potrzebuje pomocy. Byla pod wplywem demona. Udalo mi sie go wygnac." Opowiada jej wszystko - przyznanie sie Berenice do zabicia Jehanny, czarna nic, Agata ktora juz kiedys przegonilismy.
+
+Mirella pyta o dowody niewinnosci Naena - glownym dowodem jest Berenice, jak sie ocknie to wszystko potwierdzi. Nastepny trop? Joseph wskazuje Roseline de Vaux, Istern mowi ze wiemy gdzie szukac Agaty. Mirella - to lecicie tam czym predzej. Joseph w tym czasie szepcze Morlinowi zeby sprawdzil czy Mirella nie ma w sobie "nitek" xd. Morlin mowi ze nie jest magiem, tylko przekazuje wole swojej Pani.
+
+Naen rzuca pomysl, zeby ktos zostal z nieprzytomna Berenice. Najpierw zglasza sie Morlin, ale Joseph mowi ze Morlin przyda sie do walki. Joseph ostrzega tez ze ten kto zostanie, moze latwo dostac nozem od pierwszej lepszej praczki z czarna nitka, i przypomina ze w ogole nie mielismy prawa tu wchodzic - Morlin: "Moge byc pozniej za to osadzony, teraz to nie jest wazne." W koncu zostaje Naen - jest podejrzanym, wiec jak bedzie siedzial na widoku w jednym miejscu to nikt go o nic nie oskarzy, a jak ktos go zaatakuje to bedzie kolejny dowod niewinnosci. Morlin: "Nie rob nic glupiego, dobrze?" Naen: "Obiecuje, ze sie postaram."
+
+Mirella szybko pisze nam pismo - dzialamy w sprawie zagrozenia dla pacjentow Wielkiego Hospicjum i nalezy nas wpuszczac. "Nie wiem, na ile to pomoze, ale na pewno nie zaszkodzi." Pismo bierze Morlin.
+
+---
+
+Biegniemy do domu Roseline de Vaux - ja, Joseph, Morlin i Istern. Miasto zyje swoim zyciem - pielgrzymi z zabandazowanymi dlonmi, kobiety z misami do poswiecenia, dzieciaki sprzedaja biale wstazki z golebica. Nikogo nie obchodzi martwa praczka ani elf do powieszenia. Im blizej dzielnicy szlacheckiej, tym czysciej.
+
+Dom Roseline - mniejszy od palacow, ale widac ze bardzo sie stara im dorownac, fasada swiezo pobielona. Na budynku herb de Vaux - srebrna czapla nad trzema falami. Ten sam herb co na nakretce fiolki Berenice!
+
+Istern zostaje na zewnatrz z lukiem przy ogrodzie zimowym i powozowni - pilnuje tylow. My wchodzimy frontem. Przy bramie zakladam rekawice - wgryza sie we mnie i dopasowuje do reki, trace 1 Rane.
+
+Pukamy - w srodku poruszenie. Otwiera dwoch wysokich, dobrze zbudowanych typow z mieczami u bioder. Morlin pokazuje pismo Mirelli i mowi ze przychodzi w imieniu zakonu Szaliji, w sprawach swiatyni i hospicjum, zeby porozmawiac z pania Roseline w bardzo waznej sprawie. Wpuszczaja nas, lokaj prowadzi nas na gore. Lokaj i ochroniarze wygladaja normalnie - nie sa bladzi, nie maja dziwnych oczu.
+
+Lokaj otwiera drzwi i wali nas zapach irysu. Roseline stoi przy wysokim oknie w blekitnej sukni. Na stoliku lezy dziewiec bialych roz - jedna scieta tak krotko, ze jej glowka lezy wprost na srebrnej tacy. Mimo cieplego dnia w kominku plonie ogien, a na krawedzi paleniska widac resztki czerwonego wosku - ktos palil papiery.
+
+Podbiegam do kominka i wyciagam papiery - nic sie nie da odczytac, pieczec nadtopiona, nic nie rozpoznaje. Sfrustrowany wrzucam to spowrotem do ognia. "Dziwne, nie? Ze zabili te praczke i teraz ona nagle pali papiery. Akurat dzisiaj." (Maciek z boku: "Co czwartek to robi. A dzis jest czwartek.")
+
+Roseline: "Mirella nie powinna was tu przysylac." Ochroniarze staja w przejsciu do pokoju z rekami na rekojesciach - mamy odcieta droge wyjscia. Istern z zewnatrz znajduje okno naszego pokoju i ukradkiem nas obserwuje.
+
+Morlin pyta o fiolke ktora Berenice dostala od Roseline. Na chwile ja zatyka, ale szybko wraca jej pewnosc siebie - "Nie wiem, o czym mowisz. Jaki flakonik? Nie widze tu zadnego flakonika." Joseph blefuje ze fiolke z jej herbem (czapla i trzy fale) zabezpieczyla straz - "Mysli pani, ze przyniesiemy glowny dowod do glownej podejrzanej? Nie jestesmy amatorami."
+
+"Alfred, pojdz po straz." Lokaj Alfred sie klania i wychodzi. Joseph przesuwa sie bokiem, zeby nie miec ochroniarzy za plecami.
+
+Morlin mowi ze nikt jej o nic nie oskarza, przyszlismy po wyjasnienia - wedlug Berenice fiolka od Roseline miala pomoc uspic jedna z siostr. Roseline: "Znam te kobiete, ale nic jej nie podarowywalam. Ja nie sprzedaje zadnych flakonow." Pytam kto ma dostep do jej herbu - "Nie wiem. Macie jeszcze jakies pytania?". Pytam czy zna kobiete z krotkimi czarnymi wlosami - podchodzi do stolika i dlugo pije (Joseph: "Alkoholiczka."). Potem wypala "Znam duzo Agat, co w tym zlego?" - tylko ze nikt jej tego imienia nie podal (Kuba powiedzial je tylko miedzy nami, graczami), wiec to zostaje cofniete.
+
+Joseph cisnie o perfumy - czemu jej charakterystyczne perfumy czuc w pralni, gdzie znaleziono cialo Jehanny? Roseline twierdzi ze sa popularne. Joseph: wedlug naszych ustalen kupuje je tylko ona w calym miescie, a "zapach irysa i ciemnej zywicy nie jest popularny, jest dosyc charakterystyczny". I tu Roseline milknie.
+
+Ochroniarze zdejmuja rece z mieczy i krzyzuja je na piersi. Pod drzwiami slychac rozmowe lokaja z jakims facetem.
+
+Tymczasem Istern na zewnatrz (krytyczny sukces na sluch - 01!) slyszy ze przed wejsciem do domu stoi... Naen, ktory mial pilnowac Berenice w swiatyni! Gada z jakims typem, ktory mu wciska ze "zaraz wroci" i probuje sie zmyc. Naen lapie go za ramie - "Prosze zaczekac. Tutaj wyjasnimy wszystko wspolnie, prowadzimy wazne dochodzenie, prosze sie nie oddalac." Typ zrzuca jego reke - "Ja pana nawet nie znam, niech pan mnie zostawi".
+
+To Walgelin - informator, z ktorym Naen wspolpracowal przez ostatni rok, kiedy jako cichy msciciel ze znakiem liscia wymierzal sprawiedliwosc zlym ludziom. Bardzo sie polubili. Ale to informator - sprzedaje info temu kto zaplaci. Naen go straszy: "Wspolpracowalismy razem, wiesz do czego jestem zdolny, nie wkurwiaj mnie... Powiem, ze sprzedajesz cudze informacje." Walgelin: "Dobrze, juz ciszej, chodzmy do srodka."
+
+Naen, Istern i Walgelin wchodza na gore. Naen oznajmia ze Berenice sie ocknela, wszystko z nia w porzadku i dala mu fiolke - potencjalne narzedzie zbrodni. Roseline dala ja Berenice i sklamala do czego tak naprawde sluzy mikstura w srodku. No i mamy cie! Ja: "I co masz teraz do powiedzenia?"
+
+Ochroniarze przechodza na drzwi i obstawiaja zejscie na dol. A Walgelin, jak u siebie w domu, idzie do innego pomieszczenia - do gabinetu. Naen za nim, bo coraz mniej mu sie to podoba.
+
+Roseline jak gdyby nigdy nic, troche zrezygnowana, podchodzi do obrazu malej dziewczynki i zaczyna go gladzic. "To nie mialo sie tak skonczyc." Pytam czy moze wreszcie wytlumaczyc co sie tu stalo.
+
+Jej coreczka zmarla (chyba miala szesc lat). Ja na to: "No ale dobra, to nadal malo tlumaczy." - chlopaki sie smieja ze ja to w stylu "no i chuj". Przyszla do niej pewna kobieta - ta z czarnymi wlosami, ktora opisywalismy. Obiecala ze jesli Roseline pomoze jej zabrac stare plotno i pozwolic dotknac nowemu, to Agata zrobi jeszcze cos i Roseline znowu uslyszy glos swojego dziecka. Zrobila wszystko o co ja proszono.
+
+Gdzie jest stare plotno? Nie wie - ma je Agata. Spotykaly sie u Roseline, ale Agata caly czas przesiadywala "pod swiatynia". Byla ubrana jak kaplanka, z plotnem narzuconym na glowe zeby nie bylo widac wlosow... i skrzydel. Roseline widziala skrzydla! Joseph: "I stwierdzilas, ze to swietny pomysl, zeby jej pomoc?" - "To ona chciala mi pomoc."
+
+Glosu corki jeszcze nie slyszala, "bo jeszcze nie skonczylysmy". Teraz juz mialy sie nie spotykac, nie wie co Agata ma jeszcze do zrobienia. Na co ma czekac? "Na dzwony. Podczas obrzedow. Wtedy powinnam uslyszec glos swojego dziecka. Na nowo."
+
+Joseph - jak przyjdzie straz to bedzie odpowiadac za morderstwo, bo przez fiolke przyczynila sie do smierci Jehanny i pomogla ukrasc swiete plotno. Roseline - "Nie ma to teraz zadnego znaczenia". Morlin: "Plotno sakralne. Ale zgadzam sie z pania, to jest teraz niewazne. Musimy znalezc Agate i ja powstrzymac, bo bedzie wiecej ofiar. Pania zajmiemy sie pozniej." Zegnamy sie - Morlin: "Widzimy sie w sadzie", Joseph: "Suko!" (po staroswiatowemu) i wychodzac zmiata roze ze stolu.
+
+W tym samym czasie w gabinecie: Walgelin udaje ze nie widzi Naena, szybko pakuje papiery do teczki i wyciaga mape z szuflady. "Mozesz mi dac spokoj? Kazdy pilnuje swojego nosa." Naen bez problemu zauwaza ze w tych papierach jest rysunek jego liscia, jego imie i jego opis. "O ty chujku! Wrobiles mnie! Sprzedales mnie! Skurwysynie!" - i sie z nim szarpie.
+
+Walgelin chce jeszcze cos zabrac z dolnej szuflady - Naen widzi tam mape jakichs podziemi z dziwnymi znakami i opisami. Naen trzyma go oburacz za fraki i trzy razy probuje mu przywalic z bani - trzy razy nie trafia. My nic nie slyszymy, bo jestesmy zajeci Roseline.
+
+Naen przechodzi na zastraszanie - kazdy w miescie sie dowie jakim jest dwulicowym skurwysynem, nasle na niego zakon i straz, spedzi reszte dni w lochu - udane. Walgelin sie uspokaja: "Dobrze juz, nic nie robie." Naen zabiera mape i kladzie przed nim czysty papier - "Pisz oswiadczenie na czyje zlecenie dzialales, to moze unikniesz wiezienia". Walgelin pisze ze dzialal na zlecenie Roseline - odrysowal znak liscia Naena i zrobil specjalna pieczatke (matryce), zeby mozna bylo od razu odbijac lisc bez rysowania. Podpisuje sie. Naen pakuje oswiadczenie i mape do teczki, spluwa na podloge i wychodzi.
+
+Naen dolacza do nas na schodach i w biegu mowi ze Walgelin go sprzedal, chcieli go wrobic i ma na to jego podpisane oswiadczenie - szczegoly pozniej. Joseph watpi czy podpis zwyklego handlarza informacjami cos znaczy dla strazy - kazdy mogl taka kartke napisac, trzeba by pieczeci Roseline pod zeznaniami.
+
+Wtem slychac rozbita szybe. Joseph od razu zaklada ze to Roseline "zrzucila sie pewnie z okna" i chce wracac na gore - ale nie, szyba pekla w gabinecie, gdzie byl Walgelin. Wyskoczyl przez okno.
+
+Dzielimy sie: ja, Joseph i Morlin lecimy do swiatyni zeby zapobiec rytualowi (wszystkie dowody - teczka, mapa i nakretka - zostaja u Naena). Joseph jeszcze docina Morlinowi: "Czyli nie chcesz oczyscic brata ze wszystkiego?" - Morlin: "Chce oczyscic swiatynie i zapobiec plugawemu rytualowi." Naen i Istern ogarniaja gabinet i oswiadczenie Roseline. Joseph do Isterna: "Riorn, zobacz co sie stalo w gabinecie, zapierdol jakies zloto i swieczniki, bo nam sie kasa przyda." Jest 16:00, obrzad o 18:30.
+
+Istern w gabinecie - pusto, szyba rozbita. Walgelin zeskoczyl na zadaszenie ogrodu zimowego, potem na powozownie i dalej w strone furtki - za daleko. "Okazja czyni zlodzieja - filozofia Ranalda." - Istern przeszukuje szuflady i zgarnia duza sakwe z monetami. Ochroniarz widzi to z 3 metrow i nic nie robi. Istern rzuca mu tylko "Wyskoczyl." i idzie dalej.
+
+Naen mowi Roseline ze Walgelin sie do wszystkiego przyznal i kaze jej napisac oswiadczenie co zrobila na zlecenie Agaty - tlumaczy jej ze dzialala pod wplywem magii, potrzebny jest tylko ciag dowodowy. Roseline pisze baaaardzo wolno - "Niech pan mnie nie pospiesza". Naen probuje dworskich manier, przeprasza, potem przekonuje ze Agata nigdy nie dotrzymuje obietnic i ludzie to dla niej pionki - porazka. Roseline wie ze i tak jest umoczona po uszy i albo zawisnie albo bedzie musiala uciekac z miasta - caly czas liczy ze my zginiemy, a ona uslyszy corke. Przeciaga.
+
+Istern proponuje ja ogluszyc i zaniesc do swiatyni na plecach. Naen: "Chcesz paradowac z nieprzytomna szlachcianka przez cale miasto? Nie robimy tak."
+
+Istern pyta ochroniarza czemu maja ja w dupie. "Widzimy, co sie tutaj dzieje. Pracujemy, ale pomagac morderczyni nie bedziemy. Nie pozwolimy wam jej skrzywdzic, ale tez nie podniesiemy na was reki." Istern klepie go po klacie - szanuje takie podejscie. Prosi ich jeszcze, zeby pomogli doprowadzic ja przed sad, ale Naen kaze mu odpuscic.
+
+Roseline zaczyna pisac od daty i godziny ("14 dnia..., o godzinie 14:00 przyszla do mnie...") - Naen nie chce czekac, az napisze epopeje swojego zycia. Kaze jej dokonczyc i oddac oswiadczenie straznikowi do dostarczenia do swiatyni. Jak wychodzi, Roseline rzuca w niego zmieta kulka papieru - prosto w potylice. Naen: "No ty, stara raszplo." Istern klepie ochroniarza po ramieniu - "Powodzenia" - i obaj biegna do swiatyni.
+
+---
+
+Ja, Joseph i Morlin dobiegamy do swiatyni. Pod Wielkim Hospicjum stoi juz procesja - dziewiec kobiet w bialych plaszczach z naczyniami z woda, siostry, pielgrzymi, chorzy podtrzymywani przez krewnych. Bije dzwon - jeszcze nie na obrzad, tylko odlicza czas.
+
+Przy bramie domu matek stoi szesciu straznikow z Gauntierem. "Macie dowod?" Joseph: "I to nie jeden... ale teraz nie czas na to." Morlin: "Rytual jest zagrozony. Jest zdrajca w szeregach." Do matki przelozonej nie mamy szans sie dostac, do siostr tez nie, bo trwa obrzad. Joseph - material do rytualu jest spaczony, jak obrzad sie odbedzie to zaczna sie dziac straszne rzeczy. Ja - ludzie zamiast do Szaliji beda sie modlic do czegos innego. Morlin rzuca pomysl, zeby ktorys z nas przebral sie za kaplanke i stal w kregu podczas rytualu - mowie ze to musza byc elfy, bo malych kaplanek nie ma xd. Gauntier prowadzi nas do Mirelli - wpadamy do srodka w ostatniej chwili, zaraz potem zamykaja drzwi.
+
+Mirella mowi ze doszlo do zamachu na jedna z siostr krecacych sie przy magazynie z plotnami - nikt nie zginal (zakladamy ze chodzi o Berenice). Nowe plotno dalej jest w magazynie, nikt nic nie zabral, ale przy magazynie znaleziono czarne pioro. Magazyn jest zaraz obok pokoju Berenice.
+
+Tymczasem Naen i Istern dobiegaja pod zamkniete bramy - straz nie chce wpuscic Naena, bo jest podejrzany o morderstwo. Podchodzi Gauntier. Naen daje mu do przeczytania oswiadczenie Walgelina, a jak Gauntier ma zajete rece, to pokazuje mu reszte dowodow z teczki - jak podrobiono znak liscia i kto za tym stal.
+
+Gauntier odrywa wzrok od kartki: "Znak byl podobny. Pozwolilem, zeby podobienstwo stalo sie dla mnie dowodem." Odwraca sie do strazy: "Thet'An'Naen nie jest poszukiwany za smierc siostry Jehanny. Pioro pozostawiono, aby go obciazyc. Kazdy, kto podniesie na niego reke, w imieniu Domu Matek sprzeciwi sie mojemu rozkazowi." NAEN OCZYSZCZONY!
+
+"Juz idzcie. Jestescie bardzo potrzebni w srodku." Naen jeszcze kaze Gauntierowi wyslac ludzi po Roseline - utrudniala sledztwo, przeciagala oswiadczenie i miala bezposredni kontakt z Agata.
+
+---
+
+Naen i Istern dolaczaja do nas w magazynie. Nowe plotno znajdujemy po zapachu - irys i ciemna zywica.
+
+Wykladamy Mirelli cala teorie: plotno podlozyla Roseline na zlecenie Agaty - kaplanki chaosu z czarnymi skrzydlami. Agata przejmuje kontrole nad siostrami czarna nicia, widzi ich oczami i slyszy ich uszami (jak Berenice zaczela sie przyznawac, Agata przemowila do nas jej ustami) - kazda siostra moze byc opetana, nawet o tym nie wiedzac.
+
+Morlin z szacunkiem bierze plotno do rak - nic sie nie dzieje. Zwykle plotno, ale w przeciwienstwie do wszystkich innych w magazynie nie ma na nim zadnych plam od olejow ani brudu. Az za ladne.
+
+Narada. Pytam czy kaplanki moga odprawic nad nim jakis rytual i je oczyscic. Joseph ma inna teorie - Agacie chodzi tak naprawde o stare plotno nasiakniete historia, a nowe to tylko zaslona dymna (Morlin przypomina, ze byla mowa, ze plotno pamieta). Ja na to - to czemu Roseline jeszcze nie uslyszala glosu corki? Morlin: "Bo nie uslyszy. To byla tylko przyneta."
+
+Ja na to, zebysmy dzialali dwutorowo - kaplanki niech oczyszcza nowe plotno (spalic sie go nie da, swieta rzecz), a my szukamy Agaty pod swiatynia. Joseph przypomina ze Agacie od poczatku chodzilo o pieczecie, a w swiatyni jest przeciez czesc pieczeci - pas z relikwiarza. Morlin boi sie ze rytual moze zabic wszystkie kaplanki i dac Agacie dostep do pasa.
+
+Pytam Mirelle gdzie sa najnizej polozone miejsca w swiatyni - nie kojarzy zadnych podziemi. Morlin i Joseph mysla ze "pod swiatynia" moze znaczyc doslownie u progu, pod schodami.
+
+Mirella opisuje obrzad - pas wyjmuje sie z relikwiarza i przeklada na plotno, potem sie go odkrywa, akolitki na niego patrza i w ten sposob staja sie kaplankami. Pytam czy wsrod nowych akolitek jest jakas z krotkimi czarnymi wlosami - z tych dziewieciu zadna. Teoria Josepha - przez spaczone plotno akolitki nie zostana kaplankami, tylko Agata przejmie nad nimi kontrole i zyska nowe wyznawczynie. Joseph: "Tak jak Gudo powiedzial, niech sie pomodla nad tym kawalkiem materialu." Plotno i pas trzymaja wybrane kaplanki - i dociera do nas, ze jeszcze ani razu nie rozmawialismy z prawdziwa kaplanka.
+
+Morlin znowu proponuje zebysmy sie przebrali za kaplanki i stali w kregu - odwolac rytualu tez sie nie da, za wysokie progi na nasze nogi. Mirella nie widziala zadnej siostry z dodatkowym plotnem na glowie.
+
+Joseph ma teorie ze Agata moze w ogole nie byc w stanie wejsc do swiatyni, bo za duzo tu swietosci, i dziala z zewnatrz przez opetane siostry. Ja mu przypominam ze wchodzila do kaplicy w lesie - Joseph na to ze to byla mala zrujnowana kaplica na uboczu. Wiec plan Josepha: wejsc gdzies wyzej, przeczesac tlum przed swiatynia i szukac kaplanki z garbem albo z za duza iloscia materialu na sobie - a najlepiej rzucic w tlum drobniaki, bo kto nie wezmie drobniaka, ten podejrzany. Istern: "Garbata do wora!", Morlin: "Nie mamy tyle pieniedzy." Plan upada, bo wszyscy sa juz w srodku. Istern i Morlin mysla ze Agata podszywa sie pod ktoras z kaplanek - Morlinowi najbardziej pasuje ta, ktora podaje material.
+
+Przychodzi Gauntier i mowi ze bramy zostaly zamkniete dla bezpieczenstwa obrzadu. Do kaplanek, krypty ani najstarszej matki Mirella nas nie zaprowadzi.
+
+Mirella coraz bardziej wkurwiona pytaniami Josepha - "Panie elfie..." - "Nie jestem elfem." - "Panie czlowieku..." Joseph cisnie dalej ile siostr chodzi swobodnie po swiatyni. "Panie Istern, czy ja..." - Istern: "Ale to nie Istern, ja nic nie mowilem" - "Josephie, przepraszam. Czy ja wygladam na osobe, ktora spisuje osoby chodzace po korytarzu? Ten obrzadek jest poza mna." Morlin do Josepha: "Zamknij sie przede wszystkim. Przepraszam, Szanowni Panstwo..."
+
+Morlin po raz trzeci pyta o przebieranie sie za kaplanki - Mirella moze wejsc na obrzad tylko zeby pilnowac, ale my nie mozemy. Pytamy jeszcze czy ktos slyszal o podziemiach albo piwnicach. Joseph pyta gdzie trzymaja wino - "Nie trzymamy wina."
+
+Zablokowalismy sie na amen, wiec GM rzuca za Naena na Inteligencje (zdane) i pyta czy w tych dokumentach nie bylo jakiejs mapy. No kurwa - mapa z gabinetu Walgelina! (Kuba OOC: "Chcialem byc kaplanka... Odebrali mi dyde.") Na mapie sa podziemia swiatyni, a przy krawedziach dopisane dwa wejscia - jedno przez kaplice boczna, drugie przez piwnice. Okazuje sie ze swiatynia ma jedna mala piwnice - nie z winem, tylko z olejami.
+
+Po drodze Morlin pyta skad Naen ma te mape, wiec Naen opowiada cala historie - wspolpracowal z Walgelinem przy infiltrowaniu wyzszych sfer, a potem wyciagal grzeszki szlachty na swiatlo dzienne w balladach. Walgelin wykorzystal te wiedze zeby go wrobic - na zlecenie Roseline, ktora dzialala na zlecenie Agaty. Morlin: "Nie watpilem w Ciebie ani przez chwile."
+
+---
+
+Piwnica olejow jest na polpietrze, zamknieta, ale Gauntier ja otwiera. Male kwadratowe pomieszczenie z przejsciem dalej. Wedlug mapy w srodku podziemi jest stara laznia z duzym basenem i trzema kolumnami - a nad nia Sala Namaszczonych, gdzie odbywa sie rytual. Naen prowadzi z mapa.
+
+Wyciagamy bron. Mirella chce isc z nami - siostrom nie wolno uzywac broni, chyba ze przeciwko pomiotom chaosu (no to akurat sie zgadza). "Nigdy nie potrzebowalam broni." Morlin daje jej swoja tarcze ze znakiem Szaliji. Joseph znowu szepcze Morlinowi ze Gauntier i Mirella cos za chetnie z nami ida - na pewno maja nitki. Naen wysyla Gauntiera po straz.
+
+Szyk: Morlin z przodu, Mirella, Joseph, a Istern na koncu zeby miec Mirelle na oku (a nuz to ona jest Agata - Morlin: kazdy moze nia byc). Naen: "Mamy 17 minut, zeby udaremnic zamach, no chodzcie!"
+
+Schodzimy schodami - na dole niebieski plomien. Przed laznia drzwi, a do klamki przywiazana lina, ktora idzie za drzwi i przez nia drzwi sie nie domykaja. Pulapka. Istern nie umie rozbrajac pulapek. Plan: Istern (najzreczniejszy) odwiazuje line od klamki i trzyma ja w tym samym naprezeniu, a Naen (najlepsze oko) uchyla drzwi i zaglada.
+
+Po drugiej stronie na drzwiach wisi lampa z ogniem i dzban z olejem na sznurku - jak wahadlo. Jak lina poleci, dzban walnie w drzwi, rozbije sie i przejscie stanie w ogniu. A w srodku Agata - patrzy prosto na Naena. Wiedziala ze przyjdziemy i czekala. Naen macha jej paluszkami - "Czesc!". Agata sie usmiecha, unosi glowe w strone calunu i zaczyna gadac cos w nieznanym jezyku. Naen zamyka drzwi.
+
+Plan: Istern trzyma line, Joseph lapie lampe, ja przechodze Josephowi miedzy nogami i od razu strzelam w Agate - zadnych negocjacji. Morlin: "Nie strzelaj do tego, to jest olej." Ja: "Nie ma czasu na opierdalanie sie." Zza drzwi slychac coraz wiecej glosow - Agata nie jest sama. Otwieramy.
+
+WALKA!
+
+- Istern trzymajac line probuje wolna reka przygotowac luk - luk spada mu na ziemie. Trzyma dalej line.
+- Naen wbiega do srodka. Widzimy cala laznie - basen, kolumny, podwyzszenie, a miedzy pochodniami z niebieskim plomieniem rozpiety calun (stare plotno!). Do tego kilku kultystow z palkami, w tym jeden w zieleni stojacy wyzej - Joseph bierze go za strzelca. Calun zaczyna drgac - wszyscy czujemy jak przez pomieszczenie przeplywa magia.
+- Naen celuje w Agate zeby przerwac jej inkantacje, ale Agata patrzy mu gleboko w oczy i zsyla wizje - ojciec Naena przebija mieczem jego matke i pluje na jej cialo. Naen pada na ziemie, trzyma sie za glowe i drze sie wnieboglosy: "Zostaw ja! Nie, prosze, blagam, nie rob jej tego!". Naen wylaczony z walki. (Janek najpierw mowi ze ma koszulke na przerzut, a po 3 minutach przyznaje ze nie jest u siebie w domu i jej nie ma.)
+- Joseph rzuca tarcze pod nogi, przecina mieczem line i lapie dzban z olejem. Pulapka rozbrojona, przejscie nie plonie.
+- Morlin z modlitwa na ustach szarzuje na Agate, wyskakuje z podwyzszenia przed basenem i jebie ja kijem z posrebrzana koncowka w leb tak mocno, ze gdyby kij byl metalowy to by sie wygial. Dwie Furie Ulryka - prawie 30 obrazen! Agata pada na ziemie, trzyma sie za glowe i sie nie rusza. (Istern w tym czasie pyta czy ktos moze sciagnac te lampke, bo mu reka cierpnie - nie ogarnal ze Joseph juz dawno przecial line.)
+- Ja (GM przeklikal mnie w inicjatywie, wiec ide po Morlinie) - pelna salwa w lezaca Agate, zeby na pewno nie wstala. Pudlo, przerzut - znowu pudlo. Huk, dym i nic. 15 naboi w rekawicy.
+- Dwoch kultystow rzuca sie na Morlina, bo zaatakowal "ich pania" - drugi to ten w zieleni, wcale nie lucznik, tylko zwykly kultysta z palka (Morlin: "Zmylil mnie"). Morlin unika obu, nie raz walczyl z takimi smarkami. "Nie wiesz, co czynisz, grzeszniku."
+- Kultysta zza slupa leci na mnie - nie mam uniku, ale i tak mnie nie trafia.
+- Agata podnosi glowe, opetanczo usmiecha sie do Morlina i przegryza cos, co od poczatku trzymala w ustach - spaczen, tak jak juz kiedys. Wstaje i przemienia sie jeszcze bardziej - druga faza. Atakuje Morlina dwa razy - nic.
+- Kolejny kultysta wali mnie palka za 5 Ran. Zostaje mi 9 Zyw.
+- Dwoch kultystow na Josepha - obaj pudluja.
+- Istern wreszcie puszcza line, podnosi luk i naklada strzale.
+- Naen dalej w transie, Mirella probuje go ocucic - bez skutku. Tej wizji nie da sie odzobaczyc.
+- Joseph rzuca dzban z olejem kultyscie przed soba - "Lap!" - a ten odruchowo puszcza palke i lapie dzban (Joseph odpala koszulke z odwroceniem wyniku). Rozbrojony xd. Joseph podnosi miecz.
+- Z rekawicy nie da sie strzelac z przylozenia, wiec cofam sie o krok - dwa ataki okazyjne, drugi wali mnie w okolice watroby za 9 Ran. Jestem na 0. Ale salwa w kultyste obok - wszystkie 3 kule w leb: ucho, policzek i prosto w skron - mozg wylatuje z drugiej strony. Trup. +1 punkt rekawicy. 12 naboi w rekawicy.
+- Morlin w postawie obronnej - dwa ataki kultystow, oba pudla.
+- Jeden z kultystow - Luke Marot - jest wyraznie lepszy w walce od reszty (podobno moglismy go kiedys poznac, ale olalismy ten watek). Zagrywa taktycznie - biegnie na Mirelle, ktora zajmuje sie Naenem, i zaczyna ja okladac.
+- Agata znowu inkantuje - na scianach pojawiaja sie wspomnienia rannych i umierajacych, ktorych zabilismy. Joseph zdaje ("fabularnie mnie to nie rusza"), ja zdaje (odpornosc na chaos), a Istern i Morlin oblewaja i traca cala runde gapiac sie w wizje. Morlin: "A ja nikogo nie zabilem. Wczesniej tez nie." - i tak oblal. W wizji nie moze tez korzystac z postawy obronnej.
+- Kultysta ktory zlapal dzban probuje rozbic go Josephowi na glowie - Joseph robi unik, dzban rozbija sie obok.
+- Naen dalej nie moze sie otrzasnac - serce mu sie kraje, tak dlugo szukal ojca zeby go poznac i zrozumiec, a ten okazuje sie... takim kims.
+- Joseph tnie kultyste od dzbana w prawe ramie, a drugim cieciem odcina mu leb - glowa toczy sie po ziemi.
+- Chcialem walic w kultyste przy Naenie, ale moglbym trafic Naena albo Mirelle - wiec salwa w Agate. Przerzut, wszystkie 3 kule trafiaja - ostatnia w korpus, skora z piorami odrywa sie od Agaty i widac jej mieso. Ale dalej stoi. 9 naboi w rekawicy.
+- Morlin i Istern stoja jak slupy w wizjach - dwoch kultystow wali bezbronnego Morlina w prawe ramie.
+- Luke Marot oklada Mirelle - ranna, ale dalej podnosi Naena: "Dziecko, jestem przy tobie, bedzie dobrze."
+- Agata unosi sie w powietrze i odlatuje za slup.
+- Istern slyszy za soba meskie glosy - nadciaga straz. "Spokojnie chlopaki, zaraz przyjda posilki. I nie mowimy tu o cateringu."
+- Istern sprintuje w strone Morlina i wali z luku w kultyste przy nim - strzala w bark, typ mocno ranny.
+- Naen wreszcie wychodzi z transu - widzi Mirelle ze lzami na policzkach, ktora sie usmiecha ze sie ocknal. Rzuca sie z kastetem na Luke'a Marota, ktory ja bil - gruchocze mu kolano.
+- Joseph wali kolejnego kultyste bokiem klingi w leb, a potem odcina mu ramie przy barku. Kultysta pada. "Litosci to u mnie raczej nie znajdzie."
+- Widze ze Agata wyrywa kraty wentylacyjne ze sciany zeby uciec - wychodze zza slupa i wale salwa. Ostatni przerzut, trafiaja 2 kule - w klatke piersiowa, slychac gruchot kosci. Nie powstrzymuje jej to (Joseph: "wrecz podnieca"). 6 naboi w rekawicy.
+- Morlin szarzuje na Agate przez dwoch kultystow - obrywa jeszcze raz w prawe ramie z ataku okazyjnego. "O, Szalio!" - ale Agata jest Niepokojaca, Morlin traci pewnosc i pudluje.
+- Jeden kultysta w panice ucieka. Drugi wali Isterna w leb za 6 Ran - ucho juz nie bedzie wygladalo tak jak wczesniej.
+- Luke Marot z rozwalonym kolanem tez ucieka - Naen jeszcze wali go kastetem, ale typ znika w korytarzu.
+- Agata wyrywa krate i wylatuje szybem wentylacyjnym.
+- Wpada straz - szesciu chlopa. Za pozno.
+- Istern chce sie skupic na Agacie, a ona juz dawno odleciala ("tak sie na niej sfokusowalem, ze nie ogarnalem"). Probuje wiec ogluszyc kultyste obok - nie wychodzi.
+- Naen biegnie za Agata i krzyczy do strazy ze ucieka szybem - zeby zamknac budynek i odciac jej droge. Straz biegnie na gore.
+- Joseph odcina ostatniemu kultyscie reke przy lokciu. Kultysta mowi tylko "Przepraszam." i pada.
+- Biegne do krat - sa wysoko, Naen mnie podsadza. Przeciskam sie sliskim szybem i wychodze pierwszy na zewnatrz - a Agata juz wylatuje z hospicjum w strone przeciwna do miasta. Jakies 48 metrow ode mnie.
+- Pelna salwa - wszystkie 3 kule trafiaja + Furia Ulryka. Pierwsza straca ja z lotu, po drugiej w powietrzu robi sie chmura krwi, po trzeciej chmura krwi wymieszana z jej wnetrznosciami. Agata szybuje w dol i jebie o ziemie. 3 naboje w rekawicy.
+
+Biegne w miejsce gdzie spadla.
+
+---
+
+Encounter z Agata po jej zestrzeleniu - 1 na 1:
+
 Podbiegam do Agaty - widze ze Agata jeszcze cos dycha i mowi "Przepraszam..." ale mowi to do rekawicy. Glos w mojej glowie mowi niebianskim, spokojnym glosem "Jest to stworzenie ktore musisz zabic, tu i teraz..." - to glos Szaliji. Strzelam pelna salwa w glowe Agaty - jej mozg rozbryzguje sie na chodniku. Mam chec przylozenia reki do ciala Agaty. Dotykam jej ciala - jeje krew laczy sie z moja rekawica. Przeszywa mnie nieposkromiona chec doskonalenia samego siebie i slysze "Mmmm, Tak... Dobrze..." - nadal glos Szaliji. Rekawica teraz zamiast emanowac czerwienia, emanuje turkusem.
+
+---
+
+Jak bylem na privie z GM-em, chlopaki przy stole juz knuli - Morlin: "Teraz on sie zamienia w Agate, bo ma rekawice. Osiagnal limit.", Joseph: "Teraz trzeba zajebac Gude". Istern sie zali ze walka odbyla sie bez nich i ze strzelil jedna strzale.
+
+Chlopaki dobiegaja do mnie - Agata lezy martwa, a ja klecze obok niej. Joseph: "A dlaczego ty kleczysz? Juz jestes maly." i "Jak wychodziles z tej kraty, byles calkiem w porzadku." Pokazuje rany: jestem kompletnie wycienczony, oko podbite, na jedno nic nie widze, 0 Zyw. Morlin: "Podejdz do mnie, Gudo, pomoge ci." Chlopaki od razu zauwazaja nowy kolor rekawicy - Joseph mowi ze jest przyjemniejszy i spokojniejszy.
+
+Joseph mowi ze zanim wybiegl z lazni przecial liny, ktorymi calun byl przywiazany do niebieskich pochodni - plomien od razu zgasl. Plotno nie wisialo, tylko lewitowalo, a liny trzymaly je zeby nie odlecialo. Opadlo, Joseph je zwinal i ma pod pacha.
+
+Z ciala Agaty odpadaja piora, skrzydla zaczynaja sie odklejac. Glowa dalej trzyma sie szyi, wiec Joseph ja odcina. Morlin chce spalic cialo - Joseph przypomina ze na dole stoi garnek pelen oliwy z pulapki (tylko ze ten dzban rozbil sie w walce obok niego). Morlin mysli zeby wziac jakas pochodnie. Naen podchodzi i pomaga mi wstac.
+
+Istern ostroznie, zeby sie nie spaczyc, przeszukuje trupy - na koncu Agate. Znajduje:
+
+- czarny pierscien z dziewiecioma nacieciami (na jej rece) - dziewiec, jak dziewiec roz u Roseline i dziewiec przyszlych matek w procesji, przypadek?
+- list wszyty w szate
+- maly szkic Pasa Aveliny (tego pasa z relikwiarza) z imionami: Roseline, Berenice i Walgelin
+- dwa odlamki spaczenia, ktore wypadaja z szaty (z tego co mowi GM, to co Agata przegryzla przed druga faza to tez bylo spaczenie)
+
+Istern niczego nie dotyka - "Nie ma tu pieniedzy, mnie to nie interesuje" - zostawia wszystko Morlinowi. Joseph trzyma sie dwa kroki z tylu, bo juz raz palil PP przez spaczenie. Morlin zabiera pierscien i reszte, kamieni nie dotyka. Przychodzi Mirella i kaze przyniesc przygotowany wczesniej sloj - ktos dlugimi szczypcami wklada do niego oba kamienie, sloj zostaje zapieczetowany, kaplanki modla sie nad nim i go zabieraja. Joseph: "A my zesmy to patykiem tylko."
+
+Prosze Morlina zeby mnie uleczyl - proponuje wspolna modlitwe w swiatyni. Pytam: "A Ty nie jestes medykiem przypadkiem?" - Joseph: "On jest kaplanem." - Morlin: "Jestem. Jedno nie wyklucza drugiego." Idziemy razem do kaplicy - przy okazji chce z nim chwile pogadac sam na sam.
+
+---
+
+Rozmowa z Morlinem w kaplicy - 1 na 1:
+
+Morlin mnie leczy. Jak jestesmy sami, mowie mu ze przy Agacie przemowila do mnie Szalija - zaraz przed tym jak ja zabilem i zaraz po tym jak ja zabilem.
+
+---
+
+Pierscienia nie udaje sie zidentyfikowac. A list brzmi tak:
+
+"Czarnopiora. Nie przynos mi pasa. Przedmioty przywiazuja glupcow do miejsc. Przynies pamiec. Ochrona zostanie zerwana i zwiazana na nowo. Pokaze, gdzie ukryto kolejny szew (?). Nie zabijaj elfow, dopoki nie otworza archiwum. Nie zabijaj niziolka, dopoki rekawica nie nauczy sie glodu. Pozostali sa uzyteczni tak dlugo, jak wierza, ze wybieraja droge. F."
+
+Joseph: "Kurwa dzieki. Zajebac tylko mnie." xd
+
+Kto to kurwa jest F.??? I co to za archiwum ktore maja otworzyc elfy? "Pamiec" to pewnie stare plotno. I czemu ktos czeka az moja rekawica "nauczy sie glodu"...
+
+---
+
+Berenice zostaje osadzona za zabojstwo Jehanny. Mirella sprzeciwia sie torturom i natychmiastowej egzekucji - proponuje zamkniecie Berenice w Domu Pokutnym Szaliji do czasu wspolnego sadu swiatyni i wladz Couronne. Sad pyta nas o zdanie - pomoc jej uciec, wydac wladzom, oddac Szaliji czy sciac? (Naen najpierw pomylil Berenice z Roseline - "chuja nam pomogla, opozniala sledztwo" - trzeba mu bylo wyjasnic ze chodzi o te, co chciala sie zabic.) Istern i Morlin mowia ze dzialala pod wplywem, nalezy do zakonu, wiec trzeba ja oddac Szaliji i niech odpokutuje - a do tego nam pomogla, bo opowiedziala co zaszlo i wskazala gdzie szukac dalej. Joseph sie nie udziela. Berenice idzie na pokute pod straza Szaliji - pozniej dowiadujemy sie ze dozywotnio pracuje przy nieuleczalnie chorych, bez prawa opuszczania domu zakonnego.
+
+Roseline uciekla jak tylko pojawili sie u niej straznicy - zabrala tylko najblizszy majatek. Naen: "Kurde, moglem jej nogi polamac." Istern: "Dobrze, ze czesc zabralem. Hehe." Walgelin od razu po ucieczce rozplynal sie w miescie - wiemy ze gdzies tam jest, ale nie umiemy go znalezc.
+
+Nastepnego ranka przy bramach hospicjum wisi oswiadczenie - znak liscia przy ciele siostry Jehanny zostal sfalszowany, a elf pomogl powstrzymac profanacje Domu Matek i nie jest podejrzany o jej smierc. W gazecie artykul "Elf oczyszczony. Czarownica pod hospicjum". Teraz juz oficjalnie - cale miasto wie.
+
+Istern przelicza kase z sakwy z gabinetu - 200 zk. Jedna moneta pod buta dla Ranalda, zostaje 199 zk.
+
+Wieczorem w hospicjum znowu pachnie mydlem i ziolami, a nie perfumami Roseline. Czarne piora laduja w olowianej skrzyni, na drzwiach Domu Matek wisza nowe pieczecie - kazda postawiona przez inna osobe. Gauntier oddaje Naenowi sfalszowana matryce liscia - "Zniszcz ja sam." Jak metal peka, dzwon bije raz - odnaleziono ostatnia osobe zaginiona podczas paniki. Tym razem wszyscy zyja.
 
 ---
 
@@ -1780,6 +2045,7 @@ Lacznie XP: 3670 + 280 = 3950
 
 ---
 
-Na nastepna sesje przygotowac opis tego co robimy przez nastepny rok
+PUNKTY REKAWICY: 39
+STAN AMUNICJI: 18/18
 
 ---
