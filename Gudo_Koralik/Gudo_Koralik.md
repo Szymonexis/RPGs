@@ -1757,13 +1757,13 @@ Lacznie XP: 3490 + 180 = 3670
 
 ---
 
-GM - moris1928
+GM - `moris1928`
 
-Gudo (falszywe: Szafran) - Ja - molybdenum2742
-Joseph (falszywe: Madred) - Krysu - belnail
-Thet'An'Naen (falszywe: Loren) - Janek - j.mysliwy_42469
-Istern'Riorn (Istern lub Riorn) (falszywe: Tor'Ri'Eot (Torri)) - Maciek - _vyvr
-Mor'Or'Lin (Morlin) (falszywe: Mil'Wil'Naer (Willy)) - Kuba - legion7548
+Gudo (falszywe: Szafran) - Ja - `molybdenum2742`
+Joseph (falszywe: Madred) - Krysu - `belnail`
+Thet'An'Naen (falszywe: Loren) - Janek - `j.mysliwy_42469`
+Istern'Riorn (Istern lub Riorn) (falszywe: Tor'Ri'Eot (Torri)) - Maciek - `_vyvr`
+Mor'Or'Lin (Morlin) (falszywe: Mil'Wil'Naer (Willy)) - Kuba - `legion7548`
 
 ---
 
@@ -2042,6 +2042,537 @@ Wieczorem w hospicjum znowu pachnie mydlem i ziolami, a nie perfumami Roseline. 
 Zdobyte XP: 280
 Wolne XP: 70 + 280 = 350
 Lacznie XP: 3670 + 280 = 3950
+
+---
+
+PUNKTY REKAWICY: 39
+STAN AMUNICJI: 18/18
+
+---
+
+# Sesja 21 - 26.11.2026
+
+---
+
+GM - `moris1928`
+
+Gudo (falszywe: Szafran) - Ja - `molybdenum2742`
+Joseph (falszywe: Madred) - Krysu - `belnail`
+Thet'An'Naen (falszywe: Loren) - Janek - `j.mysliwy_42469`
+Istern'Riorn (Istern lub Riorn) (falszywe: Tor'Ri'Eot (Torri)) - Maciek - `_vyvr`
+Mor'Or'Lin (Morlin) (falszywe: Mil'Wil'Naer (Willy)) - Kuba - `legion7548`
+
+---
+
+PUNKTY REKAWICY: 39
+STAN AMUNICJI: 18/18
+
+---
+
+## Wyniki z [roku po sesji 20](./Rok_po_sesji_20_Gudo.docx)
+
+Zanim ruszymy z sesja, GM rozlicza rok, ktory minal od zabicia Agaty. Rzuty na drogi mamy juz za soba (GM tlumaczy jeszcze, jak czyta te wysokie: 98 to maly pech, 99 to sredni pech, a 100 to kolosalny pech), ale przez ten rok trzeba bylo jeszcze gdzies spac i cos jesc. Cztery standardy zycia - biedota, przecietny mieszkaniec, wygodny awanturnik i bogaty/szlachcic. Ceny za dzien: spanie - wspolna sala 3 pensy, pokoj na pol 2,5 szylinga od osoby, wlasny pokoj 5 szylingow; zarcie - kiepskie 3 pensy, przecietne 6 pensow, dobre 1 szyling, wykwintne 3 szylingi. Im lepiej zyjesz, tym lepiej sie pracuje - biedota to minusy, od wygodnego awanturnika w gore mozna dostac plusy. Kto robil w swiatyni (Kuchnie Milosierdzia tez sie licza), mial z automatu wspolna sale i kiepskie zarcie. Dopytuje, czy skoro droga mi nie weszla, to w ogole tam pracowalem - GM: "pracowales i tak, tylko ze nie miales dodatkowych efektow".
+
+Istern dorobil sie "na starej babie z Poznania" xd - czyli na Roseline (sakwa z jej gabinetu, GM pamieta, ze bylo w niej 200) - i funduje wszystkim wygodnego awanturnika (pokoj na pol i dobre jedzenie): 5 zk i 5 szylingow za miesiac od osoby, razem 315 zk za rok za cala piatke. Z 378 zk zostaja mu 63. Kuba: "Ja mam 35 koron, wiec nie bede mial z czego ci oddac w sumie nawet." Krysu: "Ja mam niewiele wiecej. Do konca zycia ci nie oddam." Ja nie place nic.
+
+I teraz GM: "Przez to, ze zyliscie w lepszych standardach zycia, byliscie w stanie lepiej pracowac. Kazdy z graczy uzyskuje jeden przerzut na wybrana droge, ktora mial." Ja: "O kurwa." Od razu przerzucam droge glowna G2 - i znowu nie weszlo, o 2. "No kurwa mac no! Co za gowno?" Czyli wszystkie trzy moje drogi oblane: G2 - US 63/61, G5 - SW 44/35, G1 - Plotkowanie 91/82. O G2 GM opowiada mi na privie, o G5 dorzuca jedno zdanie jak wracamy, a o G1 mowi juz przy stole. Dopytuje jeszcze, czy przez ten rok wszyscy sie wyleczyli i czy moge uzupelnic amunicje - GM: "Tak".
+
+### Droga glowna - G2 - warsztat Borina przez rok
+
+Poszedlem do Borina - przywital mnie wedrowny kowal run. Narzekal na sprzety ludzi ale wozil je ze soba ale byl w stanie robic robote. Znajac jego legendarnosc poszedlem do niego zeby znalezc prace i moze nauczyc sie czegos o mojej rekawicy albo czegos z jego kunsztu. Na poczatku Borin byl neutralny ale po jakims czasie zauwazyl ze byl na mnie wsciekly ze wogole do niego przyszedlem - powiedzial mi wypierdalac i zakazal spaczac ta rekawica czegokolwiek dookola. Wyszedlem i juz nigdy nie wrocilem.
+
+Chlopakom przy stole mowie tylko tyle, ze chcialem poznac tajniki rekawicy u takiego krasnoluda, Borin sie nazywa, ale tak mi szlo to uczenie sie, ze wypieprzyl mnie na nastepny dzien. "I na tym sie to skonczylo."
+
+### Droga poboczna - G5 - dziennik glodu rekawicy
+
+Prowadzilem dziennik przedramiennika - zapisywalem kiedy zmienia kolor, co sie dzialo tuz przedtem i po czym poznaje jego glod. Tylko ze na tyle nie bylem w stanie zrozumiec schematu jak to dziala, ze nie umialem robic efektywnych zapiskow - takich, ktore rzeczywiscie by mi cos podpowiadaly.
+
+Przy stole, zaraz po historii z Borinem, rzucam chlopakom (o dzienniku (?)): "A druga droga jest prywatna, jak sie o niej dowiecie to sie dowiecie, a jak sie nie dowiecie to sie nie dowiecie. Zalezy jak sie tutaj dalej potoczy." Krysu: "Co ty tam ruchales?" Ja: "Nie, nie, tutaj zadnego ruchu nie ma. Tutaj jest prywatna sciezka." Krysu: "Srodek dupy prosto kurwa, chyba te sciezke." xd
+
+### Droga ryzykowna - G1 - kuchnie milosierdzia
+
+Robilem w Kuchniach Milosierdzia - cos tam gotowalem, cos tam robilem, ale tak naprawde bylo to bardziej na granicy przeszkadzania niz rzeczywistego pomagania. Tu wypatrzylem jakas cycata (?) nowicjuszke, tam jakas pani wolnych obyczajow przyszla sie wyleczyc i bardzo duzo z nia gadalem, zamiast pracowac w kuchni. Jak dziewczyny mnie pogonily, to wracalem do kuchni, ale to bylo za malo. Swoja praca wyrobilem tylko tyle, ze pozwolily mi tu mieszkac - jak chce tu mieszkac to moge mieszkac, ale kasy za to nie dostane. Joseph dopowiada: "Siedz tu w kacie za miotla i tak cie nikt nie zauwazy." - GM: "Dokladnie."
+
+### Co sie stalo przez rok u reszty druzyny
+
+- Joseph:
+  - przerzuca J4 (wejscie na sluzbe do domu szlacheckiego), plus z drogi zostaje - znowu nie weszlo. GM: "Po prostu cie nie przyjeli na sluzbe."
+  - J5 (jezyk) - weszlo calkiem ladnie. Bretonski mial juz zaawansowany, wiec teraz to "jezyk szlachecki" - rozumie slang szlachty. Wylapywal dzieki temu pojedyncze informacje i dorobil sie na nich 45 zk (nikomu o tym nie mowi)
+  - J2 - weszlo, choc nie tak ladnie - staly kontakt jako alter ego w teatrze (w domu szlacheckim nie, bo J4 nie weszlo). Gral mniejsze rolki przy glownych przedstawieniach, na ktore przychodzi tez szlachta, a w przerwach i po wystepach walil na boku portreciki ("tu jakas Madonne z wielkim cycem"), zeby nazwisko alter ego nioslo sie po domach szlachty - dodatkowe 50 zk
+  - razem +95 zk. Do nastepnej profesji brakuje mu ponad 1000 PD, ma tez do nauczenia jeszcze jeden jezyk
+- Morlin:
+  - z pierwszych rzutow wszystkie trzy drogi oblane (nie zszedl ponizej 86 - Maciek: "Peszek, Leszek.")
+  - jak bylem na privie z GM-em, chlopaki kombinowali co przerzucac - Krysu radzi droge glowna, bo ma tam +10 (Przekonywanie, Kuba liczy: "To bedzie cale 65%."). Kuba kupuje jeszcze przed przerzutem jedno rozwiniecie za 100 PD ("to zawsze 5% dojdzie"), rzuca glowna - i weszlo! Kuba: "Dziekuje, Istern, to dla mnie znaczy i dla mojej bogini."
+  - zachowuje status swieckiego brata, zyskuje staly dyzur oraz opiekuna w swiatyni, a Mirella powierza mu czasem nawet prowadzenie dyzuru swieckich pomocnikow. GM: "Czyli jestes salowa."
+  - nie spi juz w sali wspolnej w hospicjum - dostal swoj pokoj i lepsze jedzenie, wiec Istern nie musial za niego placic - GM kaze mu odliczyc 45 zk (2,5 x 30 x 12 / 20). Kuba: "Tak jakbys zarobil na mnie." Maciek: "Nie, nie, nie, Kuba, ja po prostu nie stracilem, okej?" Ja: "Girl math."
+  - dwie pozostale drogi oblane
+- Istern:
+  - po oplaceniu calej piatki zostaly mu 63 zk, potem +45 zk zwrotu za pokoj Morlina
+  - z pierwszych rzutow nie weszly mu dwie drogi. Przed przerzutem rozwija Przeszukiwanie z +5 do +10 za 100 PD i przerzuca aksamitne maski ("ten Lenor miekki jak Aksamit") - weszlo, +70 zk
+  - aksamitne maski - zbadal sprawe rodzicow sprzed bardzo dawna (GM mowi cos jak "oblawa" (?)) i zdobyl posredni kontakt, ktory jednoznacznie potwierdzil, ze "oni to przezyli". Kontakt powiedzial tez, ze calkiem mozliwe, ze przez ostatnie pare lat mogli sie z nami minac - byc w tych samych miejscach co my
+  - I1 (weszla juz za pierwszym razem) - jeszcze +80 zk. Przyjmuja go na probe (?): w pierwszym etapie mial pokazac swoje umiejetnosci w miescie (stad zarobek), po roku docenili go i przechodzi do nastepnego. Miejsce i warunek kolejnego etapu ustali GM: "Twoja postac wie. Ty jeszcze nie."
+  - trzecia droga oblana
+  - pomogl Naenowi przy trzecim zleceniu (nizej)
+  - Maciek: "Ale my jestesmy teraz bogaci."
+- Naen:
+  - wgral trzy zalegle rozwiniecia, do nastepnej profesji brakuje mu 700 PD
+  - przerzuca jedyny rzut, ktory mu nie wyszedl - Gadanina, bez zadnego bonusu (Lotrzyk tu nie dziala) - chyba weszlo (?)
+  - Stare rejestry - po roku grzebania w annalach znalazl sygnature sprawy mowiacej o Alarnilu - prowadzonej kiedys w Couronne, albo po prostu dokumenty sie tu znalazly. Do samych zapisow nie dotarl, ale dzieki sygnaturze wie, w ktorym depozycie (archiwum) szukac dalej - prawdopodobnie w Couronne - tylko jeszcze nie udalo mu sie tam dostac
+  - Lokalne wystepy - Dom Piesni poniosl sie mocna slawa w Dolnym Miescie, niektorzy zamiast na rynek zaczeli chodzic do niego. Dwa razy zmienial salke, bo sie przepelnialy - teraz ma ok. 20 m2 zamiast 8: cztery sciany i lekkie podwyzszenie z desek, bez pryczy, ale z 50 osob sie zmiesci. Koncesji na drinki jeszcze nie ma. Zarobil 100 zk
+  - siatka kontaktow - trzy postacie z Dolnego Miasta, ktore moga mu przekazywac informacje (widzielismy go z nimi, bo tez tam chodzilismy):
+    - Clarine - skrzypaczka (spiew, skrzypce, taniec), partnerka sceniczna Naena, nastepczyni Lirael. Szukala wyjscia z "portowej spirali" (dlugi, przemoc, sponsorzy) - nie chciala kolejnego pana, chciala wspolnika. Po wystepie znika w tlumie "jako cien" i wyciaga info z co znamienitszych widzow
+    - Mysz i Szczurek - dwoch braci, szczury uliczne - grali za miedziaki na bebenkach z puszki i czyscili sluchaczom sakiewki. "Nie ufaja darom, ufaja transakcjom." Naen dal im zarobek w Domu Piesni zamiast na ulicy - pierwszy, ktory ich nie kupil ani nie wykorzystal
+    - placi im po 20 zk na lebka, razem 60 zk za rok
+  - zlecenia jako msciciel ze znakiem liscia - weszlo ladnie, +50 zk, bo ludzie zaczeli mu za nie po prostu placic. Za niejasne zlecenia mogl dostac nawet czterokrotnosc tego, co zarobil, ale Naen: "pozostalem wierny swojemu kodeksowi" - jako padajacy lisc obnaza patologie wyzszych sfer i pomaga biedniejszym. Smierdzace zlecenia odrzucal, a taki zleceniodawca sam trafial na jego radar:
+    - pierwsze - kowal, ktory notorycznie gwalcil zone i bil dzieci (zaplacila zona). Naen polamal mu nogi i wrzucil do wody w porcie - "mogl sie utopic po prostu, ale sam bezposrednio zycia mu nie odebralem"
+    - drugie - kobieta z nizszej szlachty zleca meza, opis jak przy kowalu. Po dwoch tygodniach obserwacji nic na to nie wskazuje (jego wspolpracownicy i koledzy mowia co innego niz ona), a maz zamozny - Naen stawia, ze baba chce przejac majatek i wykorzystac jego modus operandi, sprawdza, czy nie ma kochanka, i idzie z tym do meza. GM: "I rzeczywiscie tak bylo." Dodatkowe 50 zk
+    - trzecie - kobieta z jeszcze wyzszego rodu: maz robi dzieciom straszne rzeczy i nie wypuszcza ich z domu. Facet na zewnatrz wyglada normalnie, kobieta tez czysta, tylko ze u niej ani razu nie bylo widac siniakow, a "u tamtej" bylo (chyba u zony kowala (?)). Dzieci faktycznie nie wychodza. Naen dochodzi do sciany - wejsc do domu albo odpuscic - i prosi o pomoc Isterna, a kobieta w miedzyczasie przestaje sie pojawiac w miescie
+    - Istern znajduje klape do domu i wchodzi sam: naga kobieta spieta w kajdany - zyje, ale "wisi bezsilnie" - a na ziemi dwojka martwych dzieci. Maz gdzies w poblizu (?). Naen przekazuje to Gauntierowi, faceta zlapali i powiesili - ale dwa tygodnie pozniej powiesila sie tez kobieta. GM: to pokazalo Naenowi, ze trzeba miec 100% dowodow, ale - Naen: "za dluga pasywnosc prowadzi do smierci osob niewinnych". Kasy od niej nie wzial
+  - razem +200 zk (100 + 50 + 50) i -60 zk dla pomocnikow
+
+---
+
+Na koniec rozliczenia GM ustawia scene: przez rok kazdy pracowal i nie bylo nawet czasu posiedziec razem, dopiero dzien przed startem sesji udaje nam sie spotkac - rozpalamy ognisko przed hospicjum, jemy i gadamy. O swicie Naen i Morlin budza sie jako pierwsi i Naen postanawia sie wyzalic.
+
+Naena mocno podlamala ta trzecia sprawa - "moglem zaufac swojemu instynktowi i zadzialac wczesniej. Zbic tego typa nawet bez dowodow". Morlin: a gdyby facet okazal sie niewinny? "Nie mozesz sie obwiniac za to, co robia inni ludzie." O sobie mowi, ze Szalija go wybrala, a wsrod kaplanstwa i ludzi jest bardzo nisko, mimo ze sie stara - ale czeka i wierzy, ze kiedys to sie wydarzy. Naen by takiego traktowania z gory nie wytrzymal - Morlin: "Moze tej pokory wlasnie ci brakuje. Zawsze ci brakowalo i cierpliwosci zreszta tez." Przypomina tez, ze sa dlugowieczni i maja czas, a na zarzut Naena, ze takie czekanie to marnowanie daru: "Dlatego ja nie czekam, ja caly czas dzialam. (...) Zaczelismy jako zwykli chlopcy, ktorzy uciekaja przed wojskiem z wioski. A teraz niesiemy ze soba swiety artefakt. Bedziemy go skladac w kupe. Kazdy odnalazl jakas tam swoja droge, czy jest sluszna czy nie, to nie mnie oceniac."
+
+Na to Janek: "Gudo." - smiech, GM: "Piekne." Kuba dorzuca: "i Istern." Istern: "Co tam? Nie. Ja nie wiem, o czym mowisz. Ja po prostu tutaj reaguje na okazje." W tle slychac, jak sie budze i zaczynam cos gadac.
+
+Potem schodzi na wspominki, jak sie to wszystko zaczynalo - GM wylicza: ucieczka z wioski, jakas niziolka (?), ktora potem zniknela, Agata, ktora uciekla, ale w koncu ja dorwalismy, szare miasto bez zycia, gdzie zabilismy lowce dzieci powiazanego z Josephem, Didem i trupa cyrkowa (Greta, Vittoria, Maut), Joseph na arenie z Greta (liny nad glowami, latajace noze, na poczatku sam dostal jednym w ramie), lowy na nas w Didem, Marienburg, gdzie Peknieta Maska (czyli trupa) stanela po naszej stronie, a przed samym rozstaniem jakis przeladunek (Vittoria (?)) i troche kasy. Krysu dorzuca porwanie Naena i spotkanie wielkiego wampira, a Janek ogra Skale - "Moja ulubiona poduszka." Krysu: "Gudo go wyslal, zeby tam zjadl kogos i wtedy przestal byc swiety."
+
+GM: "Dopiszcie sobie jeden rok zycia." Od poczatku fabuly minely juz jakies cztery lata (Krysu liczyl trzy, ale GM zostaje przy czterech). Morlin ma teraz 56, Naen 49 (zaczynal z 45), Istern 54 (ustalil, ze mial 50), Joseph 23 - Maciek: "Zaczynasz trumne sobie budowac."
+
+Na koniec GM przypomina, ze w Couronne pamietaja nas z zupelnie innych rzeczy niz w Marienburgu, Didem czy w rodzinnej wiosce - z Bialej Goraczki w hospicjum, kiedy nosilismy wode chorym, i ze sprawy zabojstwa siostry Jehanny: przy jej ciele znaleziono pioro i znak wskazujacy na Naena, Gauntier probowal go zamknac, a Mirella stanela po naszej stronie i zyskalismy czas, zeby odzyskac jego honor. Dokladnie rok temu, przy uderzeniu dzwonu, Naen rozbil falszywa matryce liscia, a potem wisialo sprostowanie w sprawie Jehanny i Naena.
+
+---
+
+Swit. Dalej siedzimy przy ognisku pod hospicjum. Od placu Golebicy slychac zgrzyt kol - kon ciagnacy woz sam skreca pod brame noszy (?). Na wozie peknieta maska - znak naszej trupy. Na kozle siedzi kobieta - Greta! - i zeslizguje sie na ziemie.
+
+Ja: "Joseph?" - Joseph do niej podbiega. Pytam czy jest ktos jeszcze w tym wozie - nie, woz jest pusty, siedziala na nim tylko Greta.
+
+Podbiega jakis brat, a z nim mezczyzna z ksiega - pyta ja o imie i nazwisko. "Greta Albrecht." Typ patrzy w ksiege i zdziwiony mowi do brata: "Przeciez godzine temu wpisywalem jej smierc." Ja: "What?" Greta na to, zeby z pogrzebem jeszcze moze troche poczekal. "Czy moze ktos mi pomoze?"
+
+Ja znowu: "Joseph?" Joseph ja podnosi - Greta lapie sie za bok, siedzi w niej belt z kuszy. Joseph od razu prowadzi ja do srodka - w swiatyni zrobia to lepiej niz on, a mamy znajomosci u kaplanek, to moze ktoras wezmie ja priorytetowo.
+
+Ogladam woz: slady walki, powbijane belty z kuszy - z dwoch stron (?). "Jakim cudem ona uszla tylko z jednym pierdolnieciem w bok? Moze bylo ich wiecej?"
+
+Jak Joseph prowadzi Grete obok nas, ona lapie jeszcze Isterna za bark i wciska mu w reke drewniana golebice: "Vittoria dala mi to dla ciebie. Ja zabrali. Mauta tez." I jeszcze: "Sama mi to wcisnela. Gdybym zostala, zabraliby nas troje (?)." Ja: "Fuck?" Naen pyta, czy z panem Skala wszystko okej - "Nie wiem." Istern: "Czy Maut zyje?" - "Porwali go." Pytam gdzie, ale Joseph juz ja zabiera. Po drodze lapie ich Mirella - Joseph mowi, ze to ranna przyjaciolka (ja dopowiadam: "Dawna.") i Mirella bierze ich ze soba.
+
+(Przy stole przypominamy sobie sklad trupy: menadzerka Vittoria, zongler Piskosz - Katajczyk z polamana maska, kartomantka Madame Sybilla De Vaux, Iryna od plucia ogniem, akrobatka Greta z naszyjnikiem Szaliji, skrzypaczka Elsbet, ochroniarz Kurt, zlodziejaszek i maskotka Maut, no i Skala. Rekwizytora Wenzla "Kruka" Kramera, ktorego Naen zadzgal, na liscie zywych nie ma. Nazwisko De Vaux jak u Roseline de Vaux - Krysu rzuca "Co ciekawe, De Vaux...", ale nikt tego nie ciagnie.)
+
+Joseph krzyczy jeszcze, zebysmy z Isternem dokladnie obejrzeli woz - ile beltow, czy jest cos w srodku. Do srodka ida Joseph, Naen i Morlin, my dwaj zostajemy przy wozie. (Krysu: "Tych dwoch, co najbardziej im ufamy, po prostu zostalo. Wyjdziemy, a tam bez kol, kurwa, wszystko sprzedane." GM: "Na ceglach.")
+
+---
+
+W tym samym czasie w srodku - Joseph, Naen i Morlin u Mirelli:
+
+Mirella w pokoju chorych odslania rane - strasznie sie paprze i jest szara dookola. Mirella: potrzeba antidotum, i to szybko. Joseph do Morlina: "Sluchaj, zrob te swoje szuru-buru, czary-mary moze. Przydaj sie na cos." Morlin modli sie za Grete razem z Mirella i kladzie na niej dlonie (rzut na 4% (?)) - cudu nie ma.
+
+Mirella rozpoznaje trucizne: Szary Wrzod - widziala to juz u ludzi przywiezionych z portu. Na ogol ci, ktorzy tego uzywaja, woza ze soba odtrutke. (Janek: "Szary wrzod na dupie." Krysu: "Nie na dupie, tylko na boku.")
+
+Naen pyta Grete kiedy i gdzie byla zasadzka - dzisiaj w nocy, na trakcie miedzy Marienburgiem a Couronne, juz na samym koncu. Chwile pozniej Greta mdleje. Mirella (Leczenie na +20, bo Joseph i Morlin pomagaja) usuwa belt i oczyszcza rane. Greta jest ustabilizowana - nie krwawi, bo Mirella trzyma na ranie odkazone plotna - ale dopoki nie dostanie odtrutki, to umrze.
+
+---
+
+Tymczasem ja i Istern przed swiatynia, przy wozie Grety. Chce isc do reszty, bo obchodzi mnie co sie stalo z ta trupa - spedzilismy z nimi z rok i uratowali nam dupe (Istern: "No i z niej wywodzil sie moj mentor."). Greta przyjechala sama, po wozie widac ze bylo bardzo duzo walki i obawiam sie, ze reszta nie skonczyla tak dobrze jak ona. Dobrze by bylo przynajmniej znalezc ich ciala i ich pochowac. Z szacunku.
+
+Obaj oblewamy Spostrzegawczosc na to, co sie dzieje dookola, a Istern chyba tez druga, pod golebice (?). Oglada ja od dluzszej chwili - glowka nic nie daje, nozek nie ma, ogonek sie kreci w obie strony, ale z delikatnym oporem. Ja: "Istern, pokaz no to. Co ty krecisz ogonem golebia?" - "Dobra, ale masz mi to potem oddac, rozumiemy sie?"
+
+Rzucam jeszcze raz na Spostrzegawczosc - slabo, ale i tak zauwazam cos innego: chwile po tym jak chlopaki wbiegli z Greta do srodka, od drugiej strony swiatyni podjechal woz pogrzebowy, a woznica gada z jakims mezczyzna ze swiatyni. Za daleko zeby cokolwiek uslyszec. Wczesny ranek, wschod slonca, nikogo innego tu nie ma.
+
+Oddaje Isternowi golebice ("Masz... Baw sie golebiem, I guess.") i ide podsluchac. Schowac sie nie ma za czym, ale robie w kuchni, wiec czesto sie tu krece (chociaz zawsze wchodzilem glownym wejsciem). Biore jakies warzywa z ogrodka i udaje malego, niezdarnego chlopca, ktory myslal ze tu jest wejscie do kuchni. Chce rzucac na Charakteryzacje - GM: to bardziej Aktorstwo, a tego nie mam (ma Joseph). Ale daje furtke: "Mozesz rzucic sobie na Inteligencje - jak ci nie wejdzie, to ci sie uda. Bo chcesz glupka zagrac." Rzucam. "Tak jest! Nie weszlo!" Ja: "Moje imie Cegla." Chodze dookola nich jak taki NPC - trzy razy wchodze w ogrodzenie.
+
+Tymczasem Istern przy wozie Grety (ja tego nie widze): ogonkiem nie da sie obkrecic o pelne 360 stopni, a jak obraca golebice do gory nogami, to w srodku cos sie odbija. Wyciaga ogonek i w rece wypada mu ciemny, stozkowy cylinder z trzema obracajacymi sie pierscieniami. Kojarzy go - jak byl maly, pewien mezczyzna bardzo czesto sie nim bawil. GM: "To jest cylinder twojego ojca." (Maciek: "Dobra. Wszystko zaczyna sie spinac.") Istern dokladnie pamieta szyfr - to moze nie byc ten sam cylinder, ale jest prawie przekonany ze to ten. Uklada szyfr, klapka sie luzuje i na dlon wypada mu kamien w ksztalcie kropli i jakas notatka na jedwabiu. Istern ja czyta - tresc Maciek dostaje od GM-a na privie, my jej nie znamy.
+
+A ja pod wozem pogrzebowym slysze rozmowe. Mezczyzna ze swiatyni cos woznicy tlumaczy (?), a woznica: "To nie szkodzi. To w takim razie poprosze rzeczy." - "Jaki numer rogatek?" - "48." Tamten patrzy w dziennik, mowi ze sie zgadza, "prosze poczekac chwile" i odchodzi. (Rogatki to punkty przed miastem na szlaku, ktore spisuja wjezdzajace wozy, ze wzgledow targowych. Ja: "Rozmiar rogatki 48?" - "Nie, numer.")
+
+Woznicy nie kojarze - GM: "Jego morda jest podobna totalnie do nikogo." Na poczatku mial mnie za zwyklego niziolka, ale teraz zaczyna mi sie przygladac. Nawet bardzo. Hospicjum ma kilka wjazdow (brama glowna, brama od strony pogrzebowej i pare innych), a o tej porze jest pusto - tylko nasze ognisko, woznica przy swoim wejsciu i ja. Podchodze i pytam niewinnym tonem: "Przepraszam, czy wie pan, gdzie jest wejscie do kuchni?" - "Nie." No to krece sie dalej.
+
+Po dluzszej chwili przychodzi Gauntier i mowi woznicy, ze nie moze wydac mu rzeczy osoby zmarlej, jezeli ona nie zmarla. Intel zebrany - warzywa serio zanosze do kuchni i wracam do chlopakow.
+
+---
+
+Joseph, Naen i Morlin wychodza od Grety - jest ustabilizowana, zostaje przy niej siostra. Morlin: "Trzeba isc do portu." Joseph: ewidentnie ja gonili, a zanim dojechala, juz byla wpisana do zgonow. "To troszeczke smierdzi."
+
+Wpadam w nich i mowie co uslyszalem: byla wpisana jako zmarla, a gosciu przyjechal wozem pogrzebowym po jej cialo i rzeczy. Ja bym tam juz nie podchodzil, bo przed chwila udawalem debila, ale Joseph moze go spytac wprost po co przyjechal. Joseph woli nie - zle by sie to skonczylo, a poza tym nie ma tu zadnych praw, zeby kogokolwiek wypytywac, predzej Morlin. Mowie ze z woznica gadal Gauntier, wiec jego tez mozna spytac. Morlin: "Ja moge isc do tego woznicy."
+
+Narada. Joseph: on, Naen i Istern (najszersza siec kontaktow) ida od razu do portu po odtrutke, a Morlin ze mna bierze woznice i Gauntiera - woznica przyjechal po zwloki i rzeczy, czyli ktos go wyslal i gdzies musi z tym wrocic. Naen woli trakt: ci, ktorzy to zadali, zwykle maja odtrutke przy sobie, a wiemy mniej wiecej gdzie byla walka - lecmy tam cala ekipa, moze zdazymy kogos uratowac, a odtrutke znajdziemy na miejscu. Albo da pieniadze swoim pomagierom, Myszowi i Szczurkowi, zeby ja kupili i dostarczyli do swiatyni, a my ratujemy reszte trupy, "zanim stana sie trupami".
+
+Joseph: port jest pewniejszy - Greta powiedziala tylko, ze na trakcie w nocy, mozna nim dojechac do nastepnego miasta i nic nie znalezc. Naen: scena walki bedzie latwa do wychwycenia i "mysle, ze mistrz gry nas naprowadzi na to". Joseph: "A ja bym nie opieral sie na tym, co zrobi mistrz gry" - wyleczmy ja, to powie nam wiecej. Naen: gdyby znala dokladne miejsce, to powiedzialaby je zanim zemdlala, a to wyscig z czasem, bo ci co przezyli czekaja na ratunek. Morlin trzyma z Josephem - skoro to bylo w nocy i sa ranni, to raczej nie mieli szans tyle wytrzymac. Naen: "No dobra, widze, ze was nie przekonam. Dzialajmy, bo znowu gadamy po proznicy i marnujemy czas."
+
+Podzial: Joseph, Naen i Istern - port (plus pomagierzy i kontakty Naena). Morlin i ja - woznica: Morlin ma sie dowiedziec na czyje zlecenie i gdzie on jedzie, "a Gudo mu najwyzej... nie wiem co zrobic, szczerze mowiac, ale ruszymy z tym do przodu". (Ja sie tylko smieje.)
+
+---
+
+Joseph i Naen zgarniaja Isterna spod wozu - a on akurat probowal podsluchac woznice z Gauntierem i mowi, ze ma jeszcze jedna rzecz do zalatwienia. Joseph krzyczy: "Greta umiera, a ty masz rzecz do zrobienia, tak?" Woznica, widzac cala te zgraje, mowi cos do Gauntiera, macha reka i zawraca. Istern nic nie uslyszal - GM: "No bo ten ci ryczy nad uchem." - i idzie za nimi.
+
+Morlin zatrzymuje woznice, zanim ten zawroci woz. Mi kaze udawac tego niezbyt sprytnego gdzies w poblizu, moze sie przydac. Staje w jakiejs tam odleglosci. (Krysu: "Badz soba." Kuba: "I sie slinil.")
+
+Morlin zagaduje, czy to prawda, ze woznica szuka ciala niejakiej Grety - "Byc moze..." - bo to jego znajoma i nie wiedzial, ze zmarla. Woznica: pan Lord (?) go przysyla (to imie, nie tytul), mial odebrac cialo i jej rzeczy. "Nie dostalem ich, poniewaz podobno pani Greta zyje. A mimo tego, ze na dokumencie jest napisane, zeby odebrac jej rzeczy, no to rzeczy nie chca mi dac." Skad pan Lord sie dowiedzial? "Jest wlascicielem zakladu pogrzebowego po prostu. No i tutaj mnie wyslal." Zaklad jest miejscowy. Morlin pyta, czy moglby wsiasc z nim na woz i pojechac do tego zakladu - martwi sie o znajoma i chce sie dowiedziec, co jej sie moglo stac.
+
+GM przerywa - wszyscy poza Morlinem rzucamy na Spostrzegawczosc. Zbiorowa porazka. Krysu przerzuca i Joseph widzi: od strony szlaku idzie jakis mezczyzna, patrza sobie z woznica w oczy i typ nagle odbija. I idzie za trojka, ktora dopiero co ruszyla w strone portu.
+
+Joseph ostrzega Isterna i Naena, ze maja ogon. Pod swiatynia bic go nie chce, bo wyskoczy Gauntier - predzej w porcie. Staje na tym, ze jak typ zboczy z drogi, to Istern wtopi sie w tlum i pojdzie za nim - nie zdejmowac, tylko pilnowac, bo Istern chce sie dowiedziec kto za tym stoi. Naen: "Ale on idzie za nami, wiec bedziesz szedl za nim, ktory idzie za nami." Istern: "Tak, ale w koncu przestanie isc za wami. Przeciez nie pojdzie z wami do lozka." Typ w koncu odbija w bok. Joseph: "Bierz go." - i Istern odbija za nim.
+
+Istern ma Ulicznika, ale nie ma wykupionego Sledzenia - rzuca na polowe Zrecznosci (65, wiec na 32). Porazka, przerzut - porazka, powtorka - to samo. Tyle ze typowi tez za kazdym razem nie wchodzi. GM: "Ty po prostu za nim idziesz, on sie po prostu nie obraca." Ja: "Dwie dechy po prostu. Cegla i cegla."
+
+Pod wozem pogrzebowym Morlin widzial, ze woznica na chwile skupil sie na czyms innym, ale nie zalapal o co chodzilo. Woznica na prosbe o podwiezienie: na wozie Morlin jechac nie bedzie (?). Morlin: "Dobrze, moge isc." Tylko ze woznica nie rusza, czeka na cos. "Mozemy w takim razie ruszac?" - "Tak, tak, juz chwila." Ja stoje w tle i dalej robie za glupka.
+
+Morlin sie rozglada - po dluzszej chwili z miasta za bramy wychodzi jakis mezczyzna, a za nim Istern. Woznica schodzi z wozu i idzie w jego strone. Istern nie ma sie gdzie schowac - przy hospicjum nikogo nie ma, za miastem puste pole (na ogol stoi tu w chuj namiotow) - wiec zostaje w bramie na wyjsciu z uliczki. Widzi ich stamtad, ale nie slyszy.
+
+Morlin spod wozu i Istern z bramy ogladaja pantomime - tamci mowia cicho. Woznica i ten drugi witaja sie i zaczynaja gadac. Jeden cos tlumaczy drugiemu, drugi pokazuje rekami cos w ksztalcie kuli. Pierwszy cos mowi, pokazuje dlonia w strone hospicjum, a potem kciukiem za plecy, w strone miasta. Obaj kiwaja glowami. Po chwili ten, ktory przyszedl, pokazuje palcem na siebie i znowu na swiatynie. Jeszcze chwile dyskutuja, kiwaja glowami i ida w strone Morlina. Woznica siada na woz i odjezdza - bez slowa. Morlin idzie za nim.
+
+Ten drugi rusza dookola swiatyni. Istern za nim - po drodze mija sie z Morlinem i woznica, kazdy udaje ze nikogo nie widzi.
+
+Ja nie ide ani za wozem, ani za typem - zostaje przy swiatyni.
+
+---
+
+W tym samym czasie w porcie:
+
+Naen chodzi po zielarzach i alchemikach i pyta o odtrutke na Szary Wrzod, Joseph woli poplotkowac wsrod tych bardziej szemranych - skoro ci, co tego uzywaja, nosza odtrutke przy sobie - albo wybadac, czy ktorys zielarz nie robi dla nich zamowien spod lady. Plotkowanie: Naen - nic, kogo nie zapyta, to akurat nie ma. Joseph po sladach polswiatka trafia na jakas mala gildie zlodziei. Takie rzeczy nie sa tanie. "A ile pan dasz?"
+
+Joseph rzuca na Wycene - 03! (Krysu: "Jest to jebana wycena 03, to powinno byc za darmo rozdawane.") Jest pewien, ze przy takiej popularnosci w miescie odtrutka nie powinna kosztowac wiecej niz 10 szylingow. Daje 20. Zlodziej: 40. Joseph: "30 i ci potem portret zrobie." Staje na 38 - targowali sie w szylingach, ale Krysu przy odpisywaniu rzuca "38, dobra, to pisze na razie. Korony." (?) Odtrutka kupiona - obaj wracaja czym predzej do swiatyni. (GM: to, ze jest popularne wsrod lotrzykow, nie znaczy, ze jest latwo dostepne.)
+
+---
+
+Tymczasem Istern: typ przeskakuje przez plot swiatyni od tylu i idzie w alejke, Istern za nim. Sledzenie dalej mu nie wchodzi, ale typ nawet nie probuje sie zgubic, bo nie wie ze ktos za nim lazi.
+
+Typ dochodzi do drzwi kuchni i zaczyna sie rozgladac. Istern rzuca na Ukrywanie sie (to akurat ma) - 01! "No w koncu! Wchodze do kuchni jak kucharz." Chowa sie za winklem i od teraz nie musi juz rzucac, nie zgubi go. Tylko ze typ tez wyrzucil 01 - porusza sie po swiatyni bez najmniejszego problemu. GM: "Masz wrazenie wrecz, jakby Ranald na niego spojrzal i dal mu cala mape pomieszczen w glowie." Wyznawca Ranalda to nie jest i skradania nikt go nie uczyl, ale z jakiegos powodu swietnie mu to idzie.
+
+Typ wchodzi do pokoju, w ktorym lezy Greta. Mirelli tam nie widac. Istern nasluchuje pod drzwiami - caly czas slychac przerzucanie i przesuwanie rzeczy. Typ czegos szuka. Istern: "No dobra, to wbijam." Wchodzi po cichu i dociska typa do sciany (przeciwstawny na WW - sukces).
+
+"Czego tu szukasz? Kto cie przyslal?" Typ: "Co? Ja jestem od..." - Istern nie czeka i wali go z dynki. "Ja jestem od Vosa. Od tego od wozu." Czyli woznica nazywa sie Vos. Czego szuka? "Mialem znalezc jakas golebice." Czemu nas sledzil? "Vos dostal zlecenie od Silasa. Podobno sie znacie."
+
+GM przypomina kto to Silas: Marienburg, wtedy jak dowiedzielismy sie o przerzucie - maltretowalismy pewnego mezczyzne, zeby wyciagnac z niego informacje, a potem Morlin go leczyl, zeby tylko nie umarl. I jeszcze (za to 01 Isterna): Isternowi wydaje sie, ze Silas pracowal dla Seraphena. Kuba: "Te pieczecie." Janek: "Glowny zlol."
+
+Skad typ zna rozmieszczenie pokoi? "Nie wiem, czulem sie po prostu, chodzac tutaj, jak ryba w wodzie." Probuje sie wyszarpac - nie wychodzi mu, dostaje z dynki drugi raz. Skad Vos go wynajal? "Pracowalismy dla jednego kultu. Przyjechalismy tutaj z Marienburga." Jakiego kultu? (Ja: "Kult Seraphena!") Czerwone Korony.
+
+Czyli lancuszek wyglada tak: Seraphen - Silas - Vos (woznica) - ten typ. I wszystkim chodzi o golebice.
+
+Istern wiaze typowi lapy jakims sznurkiem i chce go prowadzic do chlopakow na podjezdzie - a tam nikogo nie ma: Joseph z Naenem w porcie, Morlin polazl za wozem pogrzebowym. Sadza go wiec zwiazanego pod sciana i pilnuje Grety. Golebica z zawartoscia caly czas jest przy Isternie.
+
+Rzut na Zrecznosc, jak dobrze zawiazal liny - slabo, a Maciek nie przerzuca, bo zostal mu ostatni przerzut. Istern staje tak, zeby typ nie uciekl przez drzwi ani nie dostal sie do Grety. Na blacie przy lozku leza narzedzia Mirelli - nie odwracajac sie do typa plecami, zbiera je jedna reka, zeby tamten nie mial w zasiegu nic ostrego, i tylem odsuwa sie o trzy kroki.
+
+- Istern (zdana Spostrzegawczosc) widzi, ze typ zaczyna sie krecic, a wsrod narzedzi brakuje jednego - ostrego, takiego do chirurgii. Typ wlasnie sie nim oswobadza.
+- Istern rzuca narzedzia za siebie i kopie go z buta w morde (WW +30, bo typ zwiazany) - pudlo, typ sie uchyla.
+- Typ wstaje. Istern szarzuje, zeby przypierdolic nim o sciane - wpada w niego.
+- Ogluszanie - WW +30 wchodzi, potem Krzepa Isterna kontra Odpornosc typa - GM: "Mu bardziej nie weszlo." Typ dostaje w leb, lezy i sie nie rusza.
+
+A ja? Caly czas bylem przy swiatyni, ostatnio przy wozie pogrzebowym. GM ustala, ze Istern mnie po prostu zostawil, a ja w koncu poszedlem do niego na gore i "w dwojke tam siedzicie". Kiedy dokladnie tam dotarlem - nie ustalilismy (?), przy samej szarpaninie nikt o mnie nie wspomina.
+
+Tymczasem Naen i Joseph wracaja z portu i po drodze mijaja woz pogrzebowy, za ktorym idzie Morlin. Joseph to ignoruje - jest skupiony na odtrutce, a widzi ze sie nie bija ani nie kloca, "moze go nawraca, akurat nie chce im przeszkadzac".
+
+Dobiegaja do swiatyni i lapia Mirelle - "Macie to? Dobra, to chodzmy czym predzej." Wchodza do pokoju: Greta lezy z czolem mokrym od potu, a pod sciana nieprzytomny typ, na ziemi jucha, bo leci mu z nosa. Ja: "A co sie kurwa dzieje?" Naen klepie Isterna po ramieniu: "Widze, ze nie proznowales, Isternie. Dobra robota." Istern: "Dowiedzialem sie paru ciekawych rzeczy." Mirelli Naen mowi tylko, ze Istern zapobiegl kolejnej tragedii i ze nie ma czasu, trzeba leczyc. Mirella podaje Grecie odtrutke i zamyka rane. Operacja sie udala - Greta spi, a szara plama, ktora pojawila sie na jej ciele, zniknela calkowicie.
+
+Tymczasem Morlin idzie za wozem pogrzebowym. Woznica w pewnym momencie zatrzymuje woz, schodzi i podchodzi do niego: "Czego ode mnie chcesz, czlowieku? Nawet nie czlowieku - elfie." Morlin: chcial porozmawiac z panem Lordem w zakladzie i zaklada, ze woznica go tam po prostu doprowadzi. "Nie doprowadze cie tam. Nie wciskaj nosa w nie swoje sprawy." Morlin: to jest w zasadzie jego sprawa, bo dotyczy jego znajomej. Woznica: "Ty lepiej sie martw o to, czy dalej golebica jest wasza." - "Co masz na mysli?" - "To, co uslyszales. Ty lepiej sie martw o to, co sie dzieje w hospicjum." Siada na woz i odjezdza. Zaniepokojony Morlin szybkim krokiem wraca do hospicjum sprawdzic, jak sie tam sprawy maja. Do zakladu pogrzebowego nie dotarl.
+
+---
+
+Wieczor. Siedzimy wszyscy razem w pokoju Grety (dalej spi) i mowimy sobie, czego sie kto dowiedzial.
+
+Joseph: "Dobra, to ja zaczne, bo ja sie dowiedzialem najmniej, czyli niczego."
+
+Morlin: "Ja wiem tyle, ze woznica byl zamieszany w te sprawe i kazal uwazac na golebice. Podobno jest z miejscowego zakladu pogrzebowego, ale nie chcial, zebym tam z nim poszedl. Jakis pan Lord jest w to zamieszany."
+
+Istern pokazuje palcem na typa, ktorego zlapal: "Ten tutaj frajer pracowal dla typka od wozu. Typek od wozu nazywa sie Vos. Dostal zlecenie od Silasa, zeby znalezc golebice, ktora mam ja. Silas pracuje dla Seraphena. A Silasa mozecie kojarzyc, bo to ten, ktorego udalo nam sie kiedys troszeczke potorturowac." (To ten, ktory sledzil nas przy magazynie elfickim - skopalismy go, Morlin go podleczyl zeby nie umarl i zostawilismy go w rynsztoku. Joseph: "To nie byly tortury.")
+
+Morlin: "A czemu ty, Istern, masz golebice?" Istern: "Chcialem ci powiedziec w swoim czasie." Morlin: "Mysle, ze nie bedzie lepszego czasu niz teraz."
+
+Naen chce juz jechac na miejsce zasadzki ratowac tych, ktorzy moga tam jeszcze oddychac - Greta dostala odtrutke, a zlapanego goscia oddajmy Gauntierowi razem z opisem woznicy, zeby go zaaresztowac. Joseph - tamci przyszli tu po golebice, wiec najpierw "dowiedzmy sie chociaz, co jest w tej golebicy, zebysmy wiedzieli, po chuj im ona jest."
+
+Istern wie, co w niej jest, ale zdradza tylko tyle, ze "to jest wiadomosc od moich rodzicow. I poki co tyle wam wystarczy." Joseph sie wkurwia - zaginela nasza trupa, Greta prawie nie zyje, my wszyscy sie narazamy, zamieszani sa w to Silas i Seraphen, wiec "informacja 'to od moich starych' nam nie wystarczy".
+
+Morlin dopytuje, czy rodzice byli w jakims zakonie (?). Istern: "Mozna powiedziec, ze Ranalda. Tak naprawde szukam ich. Mam tutaj po prostu wskazowke, jak moge dowiedziec sie nieco wiecej o ich zniknieciu. I oni na pewno nie wiedza nic o napadzie na trupe, bo kazali pozdrowic Mauta." I nie bylo to zlecenie na Mauta - "oni raczej wspolpracowali z Mautem, niz byli przeciwko niemu".
+
+Joseph dalej mu nie ufa - z takimi informacjami "nie mozemy sie nawet ruszyc". Istern po takim natloku pytan zamyka sie w sobie jeszcze bardziej (Krysu: "Od kiedy twoja postac jest zamknieta w sobie?"). Morlin do niego: "To, ze nie mowiles o swoich rodzicach, to nie znaczy, ze jestes zamkniety - ty ich nie znales, tak jak my." (Ja z boku: "Zalecialo smutkiem.") Naen staje po stronie Isterna i wytyka Morlinowi, ze sam bardzo dlugo trzymal pewien sekret przed wlasnym bratem - Morlin: "To prawda, nie jestem z tego dumny dzisiaj."
+
+Joseph - jezeli jest tam jakakolwiek wskazowka, gdzie moga byc porwani albo skad atakowac, to Istern moglby sie nia podzielic. Naen: gdyby mial taka wskazowke, to by ja powiedzial, wiec nie ma tam nic, co wplywa na aktualna sytuacje - "chodzmy i przestanmy marnowac wiecej czasu". Joseph: "Ja nie jestem wlasnie taki pewien, czy on wam mowi wszystko."
+
+Budzi sie Greta: "Musicie tak krzyczec? Ale mnie wszystko boli. Ale wy drzecie pizde." Czuje sie, "jakbym kusza dostala w zebra" - Joseph: "No to by sie akurat zgadzalo." Naen na caly glos tlumaczy jej, ze belt byl zatruty, ale zdobylismy odtrutke i bedzie zyla, i od razu chce wiedziec, gdzie szukac trupy. Greta: "Czekajcie chwile." Naen: "Poczekamy, oni w tym czasie moga byc torturowani. Nie spiesz sie." Greta pyta jeszcze o godzine (okien w pokoju nie ma) - Naen: "Minelo kilka godzin, jest srodek dnia." (GM chwile wczesniej mowil, ze siedzimy tu wieczorem.)
+
+W koncu Greta opowiada po kolei:
+
+"Dostalismy te golebice. Od ludzi, ktorzy powiedzieli, ze mamy ja przekazac do swiatyni, i jeszcze w niej jest jakas notka dla Isterna. Tam bylo cos takiego jak lza Szaliji. Jakis artefakt swiatynny, ktory mialby dojechac tutaj do swiatyni. Dostalismy po prostu zlecenie, zeby to przekazac. Dostalismy tez informacje, ze prawdopodobnie tu bedziecie."
+
+"Wszystko szlo w porzadku. Mielismy kase na podroz, wszystko sie dobrze ukladalo, ale po drodze nas napadli. Ci, co mogli, to uciekli, ale niestety Vittorie wraz z Mautem porwali."
+
+"Mielismy sie wszyscy spotkac w Couronne. Jak wiecie, jezdzimy juz troche, w Couronne tez juz kiedys bylismy. Mielismy sie spotkac pod mostem Tkaczy. Tam sie zawsze zatrzymywalismy, bo tam bylo duzo przestrzeni, zeby sie rozstawic. No i tam jest pewnie reszta - ci, co przezyli. Ja niestety zostalam postrzelona, wiec skoczylam na woz. Kto mogl, to uciekal. Jedni na koniach, drudzy na wozach."
+
+Joseph: "Czyli rozumiem, ze ta golebica to jest jakis swiety artefakt Szaliji, tak?" Greta: "Nie, nie ona. W niej byl. Jeszcze jakas notka dla Isterna miala byc." Dla trupy to bylo "zwykle zlecenie transportowe". Czyli golebica to tylko skrytka - w srodku jechala lza Szaliji i wiadomosc dla Isterna.
+
+Istern podchodzi do Morlina i bez slowa daje mu kamien z golebicy - te lezke. Morlin: "W sensie - co to jest?" (Krysu: "Plus piec do magii.")
+
+Morlin Teologii nie ma i akolita jeszcze nie jest (Kuba: "Nie, demagogiem jestem."), wiec GM daje mu Inteligencje -10, bo byl w tej swiatyni. Oblane, przerzut - znowu oblane. Krysu: "Kamien jak kamien!" Mimo to Morlin, trzymajac kamien, rzeczywiscie czuje z niego moc Szaliji - w dloniach. Jak trzymal go Istern, to nic takiego nie bylo czuc. Czym to dokladnie jest - Morlin nie wie.
+
+Pytam GM-a: "A pytanie, Czarek, czy moja postac tez cos czuje, czy nie?" GM: "Wlasnie chcialem cie wziac na boczek. Chodz na boczek, misiu." Chlopaki od razu cisna - Krysu: "Chodz, ty maluchu, na kolanko. Poloz te rekawice tutaj." Ja: "Amen."
+
+---
+
+Glos Szaliji przy lzie - 1 na 1 z GM-em:
+
+Obok Grety - ogladamy lze Szaliji - slysze glos Szaliji w swojej glowie: "Ta lza... Ona odbiera cierpienie ludziom... Leczy rany, zatrucia, zbiera bol i cierpienie w sobie..."; Szalija, poprzez rekawice przemawia dalej, "Pobierz to cierpienie do siebie a ono ci pomoze...".
+
+---
+
+Jak bylem na privie z GM-em, chlopaki przy stole ukladali plan. Joseph: "To plan dzialania jest na dwie opcje: albo walimy na ten trakt faktycznie, albo idziemy pod most." Naen: "Idziemy pod most."
+
+Teoria Josepha - porywacze mogli wyciagnac z porwanych, gdzie trupa ma sie spotkac, i specjalnie wystawic kogos z nich pod most jako wabik - na przyklad Mauta - a sami obserwowac otoczenie, zeby znalezc reszte trupy, a w szczegolnosci Grete i golebice (dla Grety to bezpieczna przystan, wiec logiczne, ze tam przyjdzie). Dlatego pod most powinna isc jedna osoba, a reszta ma obserwowac. Joseph: "Ja sie moge za Grete przebrac po prostu." Przyjdzie jako Greta - "o, jestem, jestem bezpieczna, mam golebice" - tamci sie na niego rzuca, a potem my na nich. Naen: "Ciekawe pomysly. Ja bym chcial sie ponapierdalac na tej sesji po prostu."
+
+Joseph: "Gudo ma chyba charakteryzacje, on ma wyzsza Oglade ode mnie, to moze mnie umalowac. Ja tam przypierdole aktorstwem, to takie show sie zrobi, ze..." - i tu wracam.
+
+Mowie chlopakom: "Wiec tak. Jak trzymacie te lze, to ja slysze, jak Szalija do mnie przemawia. Mowi mi, ze ta lza to jest artefakt, ktory zbiera cierpienie w sobie i pomaga ludziom." Czuje takie natchnienie, ze musze sluzyc Bogini - chce wziac lze w reke i pobrac cierpienie, ktore jest w srodku. A przynajmniej sprobowac.
+
+Joseph: "Czy Gudo pojebalo juz do konca?" Morlin: "Ale ja ci nie chce oddac tej lzy."
+
+Dopytuje GM-a, czy ta lza na czyms wisi, jakis brelok czy cos - nie, to po prostu kamien, trzymany w reku. No to chce go zlapac, dotknac po prostu. Morlin dostal go od Isterna i nie puszcza: "Czemu chcesz tego dotykac?" Ja: "Ale dlaczego nie chcesz mi tego dac? To jest obiekt naszej bogini, tak?"
+
+Naen: "Od kiedy ty, Gudo, jestes taki swiatobliwy?" Ja: "Od kiedy sama Szalija pomogla mi zgladzic Agate rok temu." Joseph na to, ze nikt tego nie widzial. Naen: "Pierwsze slysze."
+
+Ja: "No jasne. Dlaczego mi nie wierzycie?" Joseph: "Gudo, bo sie troche znamy." Pytam, kiedy ja niby zrobilem cos zlego dla druzyny i jakie maja powody - Istern: "Mamy swoje powody." Joseph: "W karczmarke z trzema cycami do dzisiaj tez nie wierzymy." xd
+
+Ja: "No ja wam mowie, ze ja chce tego dotknac, bo Szalija powiedziala, ze powinienem to zrobic, po prostu. Dotknela mnie drugi raz, jak zgladzilem Agate, i widocznie jednak ma jakis plan ze mna zwiazany." Naen: "No ale Szalija raczej nie jest fanka zabijania, nawet pomiotow chaosu." Ja: "Ale to byl pomiot chaosu. To byl widocznie giga pomiot chaosu."
+
+Mowie im jeszcze, ze jedynym z nich, ktory do tej pory wiedzial, ze Szalija wtedy przy Agacie do mnie przemowila, byl Morlin.
+
+Joseph ucina: "Panowie, moze tak. Dotykacie sobie kamienia, nie dotykacie - to jest malo wazne. Potem sobie to ustalicie, jak sytuacja bedzie troszeczke mniej napieta. Na razie wiemy tyle, ze Morlin jest kaplanem. Niech on trzyma ten kamien, potem sie podotykacie w nocy. Ustalmy teraz plan dzialania." Morlin: "Wrocimy do tematu."
+
+No i chuj - lzy nie dotknalem, niczego nie pobralem, kamien zostaje u Morlina.
+
+Joseph: "Chyba sie zgadzamy, ze idziemy pod most, tak?" Przytakuje.
+
+Joseph ma jeszcze jedna sprawe: "Gudo, czy ty byles z ta rekawica tutaj u jakiejs kaplanki? Bo ona kurwa... jak zaczela zmieniac kolory, to troszeczke zaczelo mnie to martwic, szczerze mowiac." Ja: "Bylem tylko u Morlina, nie bylem u nikogo. Sam obserwuje te rekawice, ale od roku nie mialem po co jej uzywac." Joseph: "A, no nie, to nas uspokaja." Mowi Morlinowi, zeby po wszystkim zabral mnie z tym do kogos.
+
+Ja: "A ja nie chce isc." - i marudze dalej, ze nie daja mi dotknac kamienia (?). Joseph: "Dobrze, dotkniesz kamien, jak pojdziesz, zeby cie dotknela kaplanka w rekawicach. Zreszta to kurwa jest niewazne w tym momencie. Plan jest taki, ze idziemy pod most."
+
+Joseph powtarza mi to, co wymyslil, jak mnie nie bylo: "Ja sie moge przebrac za Grete." Ja najpierw, ze przeciez sam ma charakteryzacje - "Kurwa, ale za babe? Chlop za babe?" - i ze ja chyba jej nie mam. Sprawdzam karte - mam Charakteryzacje, pojebalo mi sie z Aktorstwem (tego nie mam). Joseph: "No to ty mnie wycharakteryzujesz, ja pojde tam z aktorstwem."
+
+Robimy to przy lozku Grety, przyrzadami Josepha ("Wyciagam swoj pedzel." Greta: "Wez go moze nie przy wszystkich."). Ciuchy Grety leza obok, bo zostala rozebrana do opatrywania - podjebujemy je lasce. Joseph: "Dobra, to namaluj mnie jak ta swoja francuska aktoreczke." Rzucam na Charakteryzacje (z Oglady) - weszlo. Papier w klatke piersiowa, przy okazji lapie go za udo, az musi mi dawac po lapach ("O, przepraszam, zapomnialem sie."), i gole mu nogi do kolana - Joseph: "Co ty kurwa robisz?", przeciez ma buty do kolana. Ja: "Nie wiesz, co sie bedzie dzialo. Uspokoj sie."
+
+Joseph zaklada kaptur na glowe i bierze ze soba golebice - jest juz pusta w srodku. My wychodzimy chwile po nim.
+
+Greta, jak wychodzimy: "Pod mostem sa nasi. Ale jezeli byscie chcieli sie z tamtymi spotkac i sie wymienic, oddac, czy zrobic jakas podpuche - ona teraz jest pusta. Na wozie, ktorym przyjechalam, sa buty Mauta. On na jednej z piet mial podkowke. Wlozcie ja, zeby chociaz udawalo, ze cos tam jest w srodku."
+
+Joseph pyta jeszcze, czy maja jakies haslo do rozpoznania sie (Maciek i ja jednoczesnie: "Ptaki lataja kluczem.") - nie maja zadnego, pod mostem po prostu stoja i sie wypatruja. Greta do Josepha: "Bardzo ladnie wygladasz jak na kobiete, tylko nie wiem do konca, czemu sie przebrales." Joseph: "Potem."
+
+Joseph mowi jeszcze Mirelli, zeby miala Grete na oku, a Gauntierowi, zeby "tego goscia dobrze przesluchal po swojemu" - frajera, ktorego zlapal Istern.
+
+Przed wyjsciem spotykamy Mirelle. Widzi, co Morlin ma w dloniach: "To jest to, co ja mysle?" - i od razu bierze to w rece. Morlin jej to daje.
+
+Mirella: "Czy to jest lza Szaliji?" Morlin: "Podobno tak." Mirella: "Juz troche pelna. Wiecie w ogole, co to jest?" Morlin: "Podobno pochlania..." - wcinam sie: "Cierpienia!" - Mirella: "Tak."
+
+Joseph: "Mirella, mozemy pozniej?" Mirella: "Ja to schowam wraz z pasem moze." - czyli razem z Pasem Aveliny. Morlin: "Dobrze." Joseph: "Morlina decyzja."
+
+Morlin do Mirelli: "Jak wrocimy z ratunku, to chetnie porozmawiamy razem z Gudo o tym i o jeszcze innych rzeczach, dobrze?" Mirella chyba dopytuje: "Z Gudo?" (?) - Morlin: "Tak, to temat na pozniej." Krysu podpowiada: "Kucharzem." Morlin: "Pomaga w swiatyni. Musimy porozmawiac." (?) Mirella: "Dobrze."
+
+Czyli lza zostaje u Mirelli, pogadamy o niej po akcji.
+
+GM pyta mnie: "Gudo, czy ty masz caly czas rekawice na sobie teraz?" Mowie, ze nie - mam ja przy sobie, z boku (?), "jak nie musze jej uzywac, to jej nie zakladam". GM: "Ok. Dobra. On z taka teczka chodzi, jak Iron Man, nie?"
+
+---
+
+Idziemy w strone mostu Tkaczy. Smierdzi tu strasznie - wszystkie pomyje miasta wplywaja do tej rzeki, wali uryna tak, ze az szczypie w nos. Pewnie dlatego pod tym mostem jest tyle wolnego miejsca. Joseph zakrywa nos chusta.
+
+Ja: "Wlasnie pytanie, czy Greta chodzila w szpilkach, bo jak chodzila w szpilkach, to sie Joseph za chwile kurwa spierdolisz do tej rzeki."
+
+Joseph zdaje Aktorstwo bez problemu. GM: "Brawo. Dupa chodzi. Widzicie, ze paru panow sie obejrzalo." (GM dorabia teorie, ze alter ego Josepha to baba imieniem Madretta i ze przez ostatni rok gral wlasnie ja - dlatego teraz tak dobrze mu weszlo.)
+
+---
+
+Pod mostem stoja wozy trupy. Niektore stoja na ceglach, bo kola sa poniszczone i leza obok. Wszystkie sciany wozow poprzebijane beltami z kusz. Parenascie metrow przed wozami stoi Skala z wielkim kijem i obserwuje, co sie dzieje przed obozem.
+
+Skala: "Ej, tu nie wolno chodzic." Joseph: "To ja." Skala: "O, Greta." Joseph tylko kiwa glowa. Skala: "Ale wyroslas!" (?)
+
+Ja, Naen, Istern i Morlin nie musimy rzucac na ukrywanie - kreca sie tu ludzie, wiec po prostu stajemy z boku, na krawedzi tlumu. "Greta" idzie dalej sama. Rzucamy cala czworka na Spostrzegawczosc, czy ktos nie sledzi "Grety" albo nie obserwuje obozu (Joseph juz poszedl, wiec nie rzuca) - Istern, ja i Naen jestesmy przekonani, ze tutaj jest czysto (Morlina GM nie wymienia): nikt nie wiedzial, ze trupa ma sie tu zebrac, miejsce jest malo uczeszczane. GM: "Czy raczej - wy jestescie przekonani, ze tu jest bezpiecznie."
+
+W obozie robi sie rozgardiasz - widza "Grete", zaczynaja gwizdac, spiewac, walic w bebny, podbiegaja do niej. Skrzypaczka Elsbet: "To nie jestes ty. To nie jest Greta." Joseph: "Elsbet, cicho, prowadz mnie do wozu. To ja, Joseph." Wszystkim macha i cedzi przez zeby, zeby nie operowac glosem: "Cicho! Wszyscy do wozow. Albo tylko jedna osoba." Do wozu wchodza z nim Kurt, Elsbet i Iryna. My dalej czekamy na zewnatrz (Morlin: "Krzyk tez bedzie znakiem.").
+
+W wozie Joseph siada nogi szeroko, typowo jak facet. "Spokojnie, Greta jest w swiatyni, zostala wyleczona. Dostala jakas trucizna." Ktos z trojki (GM nie mowi kto): "My tez." - i pokazuja rany. "No wlasnie Mauta i Vittorii nie ma."
+
+Joseph tlumaczy, ze przyszedl w przebraniu, bo myslelismy, ze oboz bedzie caly czas obserwowany. Oni: "Nikt nie wie o tym, ze my tu jestesmy." Joseph - ale Maut albo Vittoria mogli cos powiedziec, albo ktos mogl ich po prostu sledzic, "tutaj po calym miescie zapieprzal karawan z czarnym koniem". Oni: "Nikt nas nie gonil." Na pewno? "Tak. W momencie, w ktorym porwali Mauta i Vittorie, to pogon za reszta odpuscili."
+
+Pytaja, czy Joseph jest tu sam - "Tak.", i zaraz: "Sa w okolicy, spokojnie, niewazne." Chca, zebysmy tez przyszli, ale Joseph nie ma na to czasu: "Przekaz mi informacje, gdzie zostali porwani, i my wtedy wyruszymy. A wy zachowujcie sie, jakby tu wszystko bylo w porzadku."
+
+Gdzie sa teraz porwani - nie wiedza. Atak byl na trakcie, trzy pochodnie przed wjazdem do miasta. W ktora strone tamci sie rozpierzchli - "Nie wiem, bo tam zostali, my ucieklismy." Joseph: "Trzy pochodnie, jedyna informacja, jaka mamy."
+
+Joseph chce jeszcze zrzucic przebranie, zostawic wszystko u trupy i wyjsc tylem albo jakims oknem - zeby ten, kto ewentualnie obserwuje oboz (on sam na Spostrzegawczosc nie rzucal), byl swiecie przekonany, ze Greta tu dotarla i zostala. Ja: "To nie bedziesz przypadkiem w samych gaciach wtedy?" GM: "Ach ci Francuzi. Tylko po miescie w gaciach chodza."
+
+Joseph ostrzega trupe, ze ktos moze przyjsc po golebice i ich zaatakowac - ale niech nie narazaja zycia, bo jest juz pusta. A jakby ktos pytal o Grete, to maja mowic, ze spi albo jest gdzies indziej - zeby wszyscy mysleli, ze wrocila do obozu, i nie szukali jej w swiatyni. Rozbiera sie do gaci (buty sobie zostawia) i wychodzi boczkiem, "przez te szczyny, przez to wszystko".
+
+---
+
+Joseph wraca do nas w samych gaciach i w butach. Nikomu nie wpada w oko - w tej dzielnicy i tak wszyscy sa w szmatach.
+
+Joseph mowi nam, czego sie dowiedzial - trupa wie tylko o trzech pochodniach od miasta. "Wiec albo lecimy na trakt i trzy pochodnie liczymy, albo dojezdzamy wlasciciela zakladu pogrzebowego."
+
+Ja mowie, ze trzy pochodnie mialyby chyba wiecej sensu, bo wlasciciel zakladu i tak bedzie tutaj siedzial. Chociaz tych, co ich napadli, raczej juz tam nie spotkamy (?).
+
+Naen: "Ale chwila, w ogole czemu nie wpadlismy wczesniej na to, zeby woznice zapytac, gdzie on mial przywiezc te zwloki?" Joseph - do zakladu pogrzebowego w tym miescie, Morlin tak mowil. Woznica dzialal na zlecenie wlasciciela zakladu i jeszcze ostrzegal Morlina, zeby pilnowal golebicy - czyli wie wiecej, niz powiedzial. Morlin - ma na sobie szaty Szaliji, wiec woznica mogl go po tym poznac. Joseph: "Mogles pojebnac kijem." Morlin: "Nie widzialem powodow."
+
+Naen: z tego wszystkiego wynika, ze porwani sa najprawdopodobniej w tym zakladzie pogrzebowym. Morlin: "Tez mi sie wydaje, ze to jest lepszy cel, bo co, jezeli wiecej cial w ten sposob mialo sie pojawic?" Istern: "No on chcial wywiezc ja jako martwa, tak?" Joseph mysli, ze im bardziej zalezalo na rzeczach po martwej, czyli na golebicy - to, ze chcieli zabrac i zakopac cialo, to sprawa drugorzedna. A wlasciciel zakladu tez pewnie dzialal na czyjes zlecenie i mial te rzeczy gdzies dalej dostarczyc.
+
+Ustalone - walimy do zakladu pogrzebowego. Tylko ze Joseph dalej stoi w samych gaciach i butach - liczyl, ze ktos wezmie jego rzeczy za niego. No nie zabralismy. Ekwipunek lezy w swiatyni, w pokoju Grety, tam gdzie Joseph sie przebieral - wracamy wszyscy do swiatyni.
+
+---
+
+I moze dobrze sie stalo, bo pod swiatynia widzimy tego samego woznice od wozu pogrzebowego - probuje sie wkrecic na teren swiatyni, glowna brama (?). Zobaczylismy sie nawzajem i jest moment konsternacji. Joseph (w gaciach) od razu biegnie do pokoju Grety po swoje rzeczy, wiec przy przeszukiwaniu go nie ma.
+
+Istern chce go ogluszyc, ale nie zabijac, bo typ moze wiedziec gdzie jest reszta. Morlin: "Bierz go." Naen leci z kastetem. Lapiemy go bez problemu (nawet bez rzutu). Morlin: wezmy go do srodka, bo tu moga nas obserwowac - zaciagamy go do swiatyni.
+
+Naen chce go najpierw rozbroic - na Przeszukiwanie rzuca Istern, porazka, przerzut - znowu porazka. GM: "Czysty czlowiek." Naen: "Dobra, rozbieraj sie, kurwa." No to rozbieramy go do rosolu. Ma miecz, sztylet, a w kieszeni plaszcza - list (GM pokazuje go nam na kanale):
+
+- list jest do Kordiana
+- ma przekazac zdobycz przy Starej Wadze nad kanalem Grabarzy
+- ma tam byc przed switem
+- "Pisarzowi powiedz, ze chcesz zwazyc sol"
+- ma dostarczyc calego ptaka
+- podpisane: S.V.
+
+Probuje sobie przypomniec, jak sie nazywal glowny zly, co chce uzyc pieczeci - chlopaki podpowiadaja: Seraphen. Nazwiska nie znamy, nikogo nigdy nie pytalismy. Ja: "Ale jest S.V. podpisane, to moze byc Seraphen."
+
+Istern lapie co innego - skoro list jest do Kordiana, to woznica to Kordian. GM: "Kordian Vos, tak." Czyli "Vos od wozu", o ktorym gadal typ zlapany wczesniej przez Isterna, to wlasnie nasz woznica. Istern od razu: "Moge zaniesc tego ptaka do kanalu Grabarzy. Wy po prostu bedziecie mnie obstawiac." Morlin: najpierw zajmijmy sie nim.
+
+Ja chce go najpierw pokazac Grecie - moze go pozna i powie nam cos wiecej, bo w liscie nie ma za duzo. Joseph (juz wrocil): "Ale jest miejsce i czas. Czego nam wiecej trzeba?" Naen tez jest przeciw. No dobra, odpuszczam.
+
+Naen proponuje oddac woznice Gauntierowi do aresztu i powiedziec mu co sie swieci. To ja lece po Gauntiera, a chlopaki niech go w tym czasie przepytaja. Morlin chcialby sie dowiedziec, czy w zakladzie pogrzebowym sa jakies straze, czy to tylko przykrywka - ale: "Nie jestem od przesluchiwania."
+
+Vosa przesluchuje Naen (mnie przy tym nie ma). Chce go zastraszyc - nie trzeba, Vos gada od razu:
+
+- pracuje dla Silasa Vane'a - czyli S.V. to Silas Vane, a nie Seraphen
+- przy Starej Wadze bedzie czekal Silas. Sam.
+- pozniej Silas ma sprzedac golebice Domowi Kupieckiemu. Kto jest tam kontaktem - Vos nie wie
+- co sie stalo z niziolkiem (Mautem) i Vittoria, ktorych zgarnal ich zleceniodawca - nie wie, ale moze sie dowiedziec od Silasa. "Ja... chce tylko przezyc." Naen: "To my sobie z nim porozmawiamy."
+
+Wracam z Gauntierem akurat jak koncza. "Tutaj jest ten typ, ktory probowal sie wkrasc do swiatyni." Gauntier: "Dobra, to w takim razie ja juz sie nim zajme." Vos: "Moze i lepiej, bo przynajmniej bede mial ochrone."
+
+Dopytuje GM czy to kanal Grabarzy czy Garbarzy - "Grabarze." (Janek twierdzi, ze w liscie jest "Garbarzy" - GM: "Nie." (?) - do sprawdzenia w liscie na Discordzie.)
+
+Naen mowi Gauntierowi co wiemy: list, przekazanie przy Starej Wadze, a potem Silas - zleceniodawca Vosa (Naen nazywa go "wlascicielem domu pogrzebowego", chociaz wlascicielem mial byc pan Lord (?)) - mial to przekazac dalej do Domu Kupieckiego, gdzie siedzi ktos, kto finansowal cale przedsiewziecie. Prosi, zeby Gauntier uprzedzil swoich ludzi, ze bedziemy dzialac w tych dwoch rejonach, i zeby ubezpieczali okolice, jakby ktos probowal uciec. Gauntier: "Bardzo bym chcial, tylko niestety problem jest taki, ze jest noc. Swiatynia musi byc chroniona, a strazy nie poinformuje o tej godzinie."
+
+Naen: to daj glejt ze swoim podpisem, zebysmy mieli co pokazac, jak beda chcieli nas zamknac. Gauntier wypisuje glejt i przybija pieczatke swiatynna - "Jezeli to cos pomoze." Glejt ma Naen.
+
+Joseph ma jeszcze propozycje: "Ja moge sie za tego Kordiana tez przebrac, nie? Skoro ten Silas bedzie na niego czekal." Naen: "Ty, to jest genialne" - i mamy ptaka, w ktorym nie ma juz tego co trzeba, tylko podkowka Mauta. Ciuchy Vosa mamy, ja dorzucam, ze rynsztunek tez - tylko ze oni sie przeciez kiedys widzieli, wiec zostaje twarz.
+
+Znowu rzucam na Charakteryzacje - trzeba zrobic tylko twarz, wiec +20. Sukces. GM: "To jest bez problemu. Az macie ochote mu jebnac."
+
+Plan (Naen) tak jak pod mostem - idziemy za Josephem, na miejscu obstawiamy teren dookola i na jego sygnal wkraczamy. Joseph idzie z golebica - "z pelnym ptakiem".
+
+---
+
+Dzielnica kupiecka. Stara Waga to budynek kupiecki, a przed nim rzeczywiscie stoi waga, na ktorej wazy sie towary. Srodek nocy, nikogo nie ma - a w liscie bylo "przed switem", wiec mamy jeszcze pare godzin.
+
+Joseph (jako Vos) podchodzi do wagi - pusto, wiec udaje ze przyszedl o zlej godzinie i powoli odchodzi. Morlin proponuje w miedzyczasie sprawdzic zaklad pogrzebowy, ale zostajemy i czekamy.
+
+Wszyscy rzucamy na Odpornosc +20, zeby nie zasnac. Mi wchodzi ledwo ledwo. Joseph oblewa, ale odwraca wynik koszulka. Nikt nie zasypia.
+
+Przedswit - slonce jeszcze nie wzeszlo, ale robi sie jasniej. Przed waga staje mezczyzna - siwy, wlosy przylizane do tylu (?), elegancki pan. Stoi i czeka. Istern pyta, czy widzi w nim czastke Ranalda - nie.
+
+Joseph daje mu pare minut, zeby nie byc podejrzanie pierwszym klientem. My (bez Josepha) rzucamy na Ukrywanie sie +30, bo mielismy duzo czasu zeby sie pochowac. Mi pierwszy rzut nie wchodzi, wiec przerzucam - "Kurwa, ten co ma 95!" (?). Schowalismy sie bez problemu.
+
+Joseph podchodzi z golebica i mowi, ze chcialby zwazyc sol. Pisarz tylko kiwa glowa, otwiera drzwi za soba i pokazuje mu zeby wszedl. Potem zamyka za nim drzwi na klucz, chowa klucz do kieszeni i wraca na swoje miejsce przy wadze. Joseph siedzi zamkniety w srodku, sam.
+
+Dopytuje, co to za budynek - duzy dom kupiecki (czy to ten sam "Dom Kupiecki", ktoremu Silas ma sprzedac golebice - nie wiadomo). Obchodze go dookola, zeby zobaczyc czy jest inne wejscie:
+
+- w waskiej alejce z boku jest jedno przejscie - ewidentnie dla personelu
+- z tylu duza brama na wozy, pelno poustawianych wozow
+- przy tej bramie jeszcze mniejsze drzwi
+- kreci sie tam dwoch typow - przypinaja i przesuwaja wozy, zeby wszystko bylo gotowe na otwarcie dnia
+
+W teorii moglbym sie ucharakteryzowac na jednego z nich, ale to troche trwa - no i przy pierwszym pytaniu bym sie wysypal, bo Aktorstwa nie mam (?). Na razie nic nie odwalam - wracam do chlopakow.
+
+Naen ma pomysl: podejdzie do Pisarza jako drugi pisarz i go zagada, a wtedy Istern zwinnymi palcami zabierze mu klucz. Istern: "Pamietaj, ze zwinne palce moga nie wyjsc, a ja nie mam juz przerzutu." (poszedl na przeszukiwanie Vosa). Naen: najwyzej typ zacznie gonic Isterna i bedziemy mieli wolne dojscie do drzwi. Morlin: ale drzwi sa zamkniete. Ja: to trzeba bedzie je wywazyc, tylko potem cala reszta ze srodka sie na nas rzuci. Istern zaklada kaptur.
+
+Naen podchodzi i nawija - piekny poranek, pan tutaj pisarz, on tez pisarz, Thet'An'Naen, Dom Piesni nieopodal... Gadanina na -10, bo rozmowa bardzo randomowa. Ja: "Bo on nie jest pisarzem, tylko to jest jego, kurwa, ksywa." Naen odpala koszulke (odejmuje wynik rzutu od 101) - bardzo ladny rzut. Pisarz zagadany, Istern dostaje +30.
+
+Istern rzuca na Zwinne palce +30... i porazka. Klucz jest w przedniej kieszeni plaszcza, wiec od tylu nie da sie po niego siegnac niezauwazenie. Istern stwierdza wiec, ze w niego wpadnie - i z taka zloscia chce wyrwac klucz, ze zaczyna zdzierac z niego plaszcz.
+
+- Istern: "Jezus Maria, przepraszam! Padlem na pana i sie zaplatalem" - i laduje lape w druga kieszen. W ktorej klucza nie ma.
+- Pisarz: "Niech pan wyciagnie rece z moich kieszeni! Straz! Straz!"
+- Inicjatywa - tylko Istern i Naen, my z Morlinem siedzimy schowani dalej. Istern wali go z banki, zeby wyrwac klucz - rzut na WW, pudlo. Pisarz wyszarpuje mu plaszcz z rak i odskakuje. Klucz zostaje u niego. Istern: "Dobra, spierdalam."
+- Naen ratuje sytuacje: "Boze, kieszonkowiec! Wracaj tutaj!" - i biegnie za Isternem. Gadanina na -20 - wchodzi. Pisarz: "Tak, trzeba go lapac, niech pan go lapie!"
+
+(Krysu: "Przy takich akcjach to ja zaluje, ze my w Cthulhu nie gramy, nie?" Maciek: "A jak tam by bylo?" Krysu: "Zginalbys. I bys poszedl do wiezienia.")
+
+Istern i Naen znikaja za naroznikiem. My z Morlinem widzimy z ukrycia, jak do Pisarza przybiega straz, a on im tlumaczy co sie stalo.
+
+Istern wywraca plaszcz na druga strone, zdejmuje kaptur i siada na laweczce. Naen czeka za winklem z glejtem od Gauntiera. Straz wpada na niego: "Gdzie jest ten mezczyzna?" Naen: "Nie klopoczcie sie nim, to byl element operacji." - i wyjmuje papier - "Tutaj prosze, poswiadczenie od dowodcy." Starszy straznik zaklada okulary. Przekonywanie +20 wchodzi - oddaje papier i straz biegnie dalej. Przy Isternie sie zatrzymuja... i tez biegna dalej.
+
+No i chuj - klucz dalej u Pisarza, a Joseph dalej zamkniety w srodku.
+
+GM zabiera Krysa na osobny kanal. My gadamy, jak inaczej dostac sie do budynku, gdyby Josephowi nie poszlo - Istern ma line, mozna by sprobowac wejsc na dach.
+
+---
+
+Joseph u Silasa w Starej Wadze - 1 na 1 z GM-em:
+
+Pomieszczenie bardzo duze i dlugie, ciemne, zadnych okien. Po lewej masa towaru - wozy, worki. Po prawej bardzo dlugi blat, na jakies 3/4 dlugosci pomieszczenia. Tam gdzie blat sie konczy, od strony wejscia, sa schody na pieterko, a na pietrze jeszcze jakies drzwi. Przy stole siedzi Silas - Joseph go kojarzy (ten sam Silas z Czerwonych Koron, ktorego przesluchiwalismy w Marienburgu).
+
+Silas: "Vos, chodz tutaj." i "Masz to?" Joseph podaje mu golebice z podkowa w srodku. Silas: "Cos dziwnie brzmisz." Joseph zwala to na ganiajace go elfy i niziolki - "jeden wierszem, drugi kurwa w kiecce".
+
+Silas wyciaga ogon golebicy - "O! Mamy to." i "To powinien byc jakis kamien. Mowili, ze dobrze, zeby byl naladowany, wtedy bedzie wiecej kasy." I wyciaga ze srodka podkowe. "Vos, co to jest?" Joseph: "Dla mnie to jest podkowa." - a w liscie bylo, zeby dostarczyl calego ptaka. Silas: "No wlasnie, calego. Calego. Lacznie z zawartoscia."
+
+Joseph bajeruje - kobita trafila do swiatyni i tam ja ratowali. Silas: "To ona przezyla?" (nie wiedzial, ze Greta zyje). Joseph ciagnie: po ciemku wbil sie miedzy chorych, zawinal golebia, uciekl przed nami i przeczekal do switu. Wmawia mu, ze musielismy go oszukac, a teraz czekamy pod swiatynia i krecimy sie kolo jego wozu.
+
+Silas: "Musisz znalezc kamien." - i opisuje mu mniej wiecej lze Szaliji. "Oni to maja. Wyjdz mi stad, zanim sie wkurwie." Joseph probuje wyciagnac go na zewnatrz, zeby zaszedl nas od tylu - Silas: "No i tak tu nie wejda, jak nie znaja hasla." i "Mi jest niepotrzebne sie z nimi tluc. Ty masz mi przyniesc kamien." W koncu: "Dobra, schowaj sie gdzies. Jutro sie widzimy o tej samej godzinie."
+
+Joseph nasluchuje - na gorze sa co najmniej cztery osoby, slychac ich oddechy i chyba ktos naciagal kusze. Nie kreca sie, tylko obserwuja.
+
+Idac do drzwi jeszcze go prowokuje - ze ten elf, jakis bajkopisarz czy poeta, caly czas gada, ze mu strasznie wpierdolil, ze sie go nie boi i na niego czeka, i ze wszyscy chlopaki to slysza. Silas wstaje, lapie butelke (przygotowana, zeby sie napic z Vosem na dobicie dealu) i rzuca nia w Josepha: "Wypierdalaj stad, zanim cie oskoruje!"
+
+Joseph lapie za klamke - zamkniete. "No jak mam wyjsc, jak sa drzwi zamkniete?" Silas: "Nie wiesz?" Spostrzegawczosc - krytyczny sukces - 01! GM: "Kurwa, dobrze, ze ci wyszlo to, bo juz mialem cie tu zamykac." Klucza zadnego nie ma, ale Joseph - sam nie wie skad to wie - puka trzy razy w drzwi i drzwi sie otwieraja. Maja stale haslo na wychodzenie: drzwi sa zawsze zamkniete na klucz, puka sie trzy razy i ochroniarz otwiera z zewnatrz.
+
+Otwiera Pisarz. Joseph w polotwartych drzwiach: "Slyszalem, ze ten mlody elf cie jeszcze wyruchal, nie?" Silas: "Ty kurwo!" Joseph zamyka za soba drzwi - slychac jak odbija sie od nich kufel i krzyk: "Nie wracaj bez kamienia!" Joseph dolacza do nas.
+
+---
+
+Joseph wraca troche mokry na jednym barku i opowiada: Silas tam siedzi, strasznie zdenerwowany. Wiedzial jak otworzyc golebice i od razu sie kapnal, ze w srodku nie ma tego co powinno byc. Na schodach, na pietrze, stoi czterech kusznikow - nie widac ich, bo swiatlo pada tylko na stol Silasa. "Czekali, az cos zrobie, zeby mnie skasowac. Dlatego wyszedlem." Kazal mu wrocic jutro o tej samej porze - juz z towarem.
+
+I na koniec: "No, powiem tak, Naen... jest bardzo wyczulony na twoim punkcie." Dopytuje co to znaczy - Joseph przyznaje, ze chcial go sprowokowac i obnizyc mu morale przy jego ludziach: przypomnial mu, ze dostal wpierdol od bardzo mlodego elfa, i dodal cos od siebie. Ja: "Co takiego?" Joseph: "Uuuugh... Ze Naen po prostu go tam jeszcze wyruchal."
+
+Silas ma bardzo krotki lont - rzucal za Josephem kuflem i butelka - ale kontrakt jest dla niego tak lukratywny, ze mimo wszystko go wypuscil. Klucz ma tylko ten facet przy wadze, a zeby wyjsc, trzeba zapukac dokladnie trzy razy. "To jest zorganizowana grupa albo kult, nazwijmy to jak chcemy."
+
+Naen pyta o zakladnikow. Joseph: zadnych sladow, "czysto, sterylnie" - pomieszczenie przygotowane typowo pod przekazanie golebicy. Naen: chyba ze trzymaja ich w piwnicy, ale to dom kupiecki, raczej nie. Istern: "Mi sie wydaje, ze oni sa tam u grabarzy." Joseph mysli, ze Silas ma tu swoja baze - albo oplacil tych czterech, albo to jego grupa. "A kusze pasuja do ataku na karawany."
+
+Narada. Joseph: albo wchodzimy po cichu przez jakies okno, albo kasujemy goscia z kluczem i bierzemy Silasa "na bomby", poki tu jestesmy - wiemy, ze jest ich okolo czterech na pietrze, a jakbysmy skasowali kusznikow od gory, to Silas na dole jest bez szans. Mowie, ze z tylu sa dodatkowe wejscia - ale to i tak sie skonczy otwarta walka. Istern: odstrzelic ich, a jednego przesluchac.
+
+Naen chce isc do zakladu pogrzebowego, bo najbardziej zalezy nam na zakladnikach ("Ja bym poszedl do zakladu pogrzebowego. Teraz."), a strazy powiedziec, ze w domu kupieckim siedza rozbojnicy, ktorzy napadli na karawane pod miastem. Joseph: "Ciezko bedzie im cokolwiek udowodnic. Bo kazdy moze miec kusze." - i nie wiemy, co nas spotka w zakladzie, a tu mamy pewnosc, ze Silas wie gdzie sa zakladnicy. Po jego wizycie moze sie juz dzisiaj nikogo nie spodziewaja. Morlin: "Albo beda bardziej przygotowani." i "A moze to jest pulapka wlasnie? Skoro mu powiedziales o tym elfie..." Joseph: "Ale sluchaj, jezeli my wiemy, ze to jest pulapka, to wtedy to jest nasza pulapka." Ja: "To jest ta odwrotna psychologia, o ktorej mowia, tak?"
+
+Joseph: spodziewaja sie nas od frontu, wiec liczy na line Isterna. Istern: "Mam line, ale wspinam sie nie najlepiej."
+
+Pierwszy pomysl Josepha - niziolek na dach: "No to wyslemy Gudo, on jest najmniejszy, no podsadzimy go, kurwa, no to wejdzie tam. Wejdzie, rozpierdoli tych czterech ta rekawica." - a reszta od frontu, jak uslysza strzaly. Ja: "Ja nie widze nic zlego w tym planie. Wcale, wcale." Pytam, czy daliby rade wywazyc frontowe drzwi - Morlin: wtedy wszyscy beda zaalarmowani. Joseph: dlatego najpierw trzeba miec kogos na gorze, bo z kazdego, kto wejdzie nieproszony frontem, kusznicy zrobia sito. Naen: "Silasa zostawcie mi." Morlin: "No a jak cos pojdzie nie tak?" Ja: zawsze cos idzie nie tak i zawsze wychodzimy bez szwanku. Istern sprobuje wejsc ze mna, a jak sie nie uda, to wejdzie z reszta. Morlin boi sie, ze my z Isternem bedziemy w srodku, cos pojdzie nie tak, a reszta spod drzwi nie da rady nam pomoc.
+
+Tylko ze budynek to magazyn, cos jak nizsza hala magazynowa - podsadzic mnie do okna "nie ma szans". Joseph: "A wrzucic go?" Ja: 35 kilo, musieliby byc mocni. GM: "Bys musial zrobic proce dla niskoroslego."
+
+Moj pomysl - lina: Istern wspina sie na gore, zrzuca line, ja sie przewiazuje i on mnie wciaga (wejscie dla sluzby jest z boku, ale nas interesuje pietro). Naen: wspinanie to Krzepa, "a nia chyba nikt z nas nie grzeszy". Morlin: to potrwa nie wiadomo ile, a dookola chodza straznicy. Ja: "10 minut max, no come on." Naen: straznicy juz wiedza, ze tu dzialamy, i nie beda przeszkadzac.
+
+Trzeci pomysl, znowu Josepha - i ten bierzemy. Przeciez znamy haslo, a Pisarz nie kojarzyl Josepha z twarzy, wystarczylo powiedziec odpowiednie slowa. Joseph: "Zaloz kaptur na glowe, rekawice, wygladaj groznie, powiedz haslo do wejscia." Czyli:
+
+- ja w rekawicy i kapturze podchodze do Pisarza, mowie ze chce zwazyc sol i wchodze frontem
+- w srodku strzelam tylko do gory - w kusznikow na pietrze
+- reszta wpada w tym czasie od tylu (Joseph: "my wtedy z Isternem od tylu, jakby otworzyl nam drzwi") - kto ma im te drzwi otworzyc, nie ustalilismy (?) - i bierzemy ich w kleszcze
+- Silasa bierze Naen
+
+Ja: "To w sumie mozna by bylo tak zrobic, to byloby najlatwiejsze." Naen dopytuje o trzy uderzenia - sa na wyjscie, na wejscie jest "chce zwazyc sol".
+
+Joseph: "No dawaj, Gudo, zakladaj rekawice." Ja: "Dobrze, to... Zakladam rekawice." Pytam jeszcze, czy moge zarzucic na siebie jakis plaszcz - GM nie zdazyl odpowiedziec. Naen: moze najpierw niech Istern sprobuje sie wspiac, bo jak nie da rady, to plan sie troche posypie - w sumie racja. GM: "Dobra, czyli juz wiecie, co robic, tak?" Ja: "Tak." Krysu: "Mniej wiecej." Kuba: "Nie robic tego, na przyklad."
+
+I w tym miejscu GM zatrzymuje sesje - nastepna zaczynamy dokladnie od tego momentu. Mamy sobie zapisac co zaplanowalismy, bedzie jeszcze czas na alternatywy, jak stwierdzimy ze chcemy cos zmienic. Krysu: "Nic nie zmieniamy, wpadamy tam." Zalozenie rekawicy zdazylem tylko zadeklarowac - GM nie policzyl mi jeszcze 1 Rany za zalozenie, do ogarniecia na starcie nastepnej sesji.
+
+---
+
+Po sesji GM zdradza, ze Joseph mial niesamowitego farta z tym 01. To byl chwyt, na ktory sie zlapalismy - grupa jest zorganizowana, nie bez powodu zamyka drzwi na klucz i ma znak na wyjscie, ktorego nie znalismy. Krysu: "Plan byl taki, ze mialem tam zostac." GM: "Tak, sesja miala sie skonczyc w momencie, w ktorym on zostal pojmany."
+
+Na Aktorstwo GM nawet nie kazal rzucac - bylo tak ciemno, ze Joseph w ciuchach Vosa i z jego twarza byl nie do rozpoznania. Krysu: "Zreszta tego Silasa to tak naprawde chuj obchodzi, kto mu to przyniesie." GM: "Dokladnie."
+
+Feedback o "nowym-starym watku": Maciek wniebowziety - wreszcie watek dla niego. Kuba troche zaluje, ze sie tak rozdzielalismy - GM przyznaje, ze nie do konca to przemyslal, bo rzeczy dzialy sie jednoczesnie.
+
+GM zdziwiony, ze nikt z nas nie zrobil sobie zakupow przez rok - Krysu chcial, ale od razu podjechal woz i nie bylo kiedy. Joseph chcialby dac zlecenie kowalowi, a ja jako jedyny bylem z rekawica u krasnoluda - no, poszedlem raz i mnie wyjebal, ale wiem gdzie Borin ma warsztat. Krysu napisze w tej sprawie do GM-a.
+
+---
+
+Zdobyte XP: 160
+Wolne XP: 350 + 160 = 510
+Lacznie XP: 3950 + 160 = 4110
 
 ---
 
